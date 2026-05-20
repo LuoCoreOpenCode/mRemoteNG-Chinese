@@ -1,0 +1,1810 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MenuItem_About" xml:space="preserve">
+    <value>mRemoteNG ??</value>
+  </data>
+  <data name="ActiveDirectory" xml:space="preserve">
+    <value>Active Directory</value>
+  </data>
+  <data name="AddNodeFromXmlFailed" xml:space="preserve">
+    <value>AddNodeFromXML ??!</value>
+  </data>
+  <data name="AllowOnlySingleInstance" xml:space="preserve">
+    <value>??????? ?? ????? ??(mRemoteNG ??? ??)</value>
+  </data>
+  <data name="Always" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="AlwaysConnectEvenIfAuthFails" xml:space="preserve">
+    <value>??? ?????? ?? ??</value>
+  </data>
+  <data name="AlwaysShowPanelSelection" xml:space="preserve">
+    <value>??? ?? ?? ???? ?? ??</value>
+  </data>
+  <data name="AlwaysShowPanelTabs" xml:space="preserve">
+    <value>?? ? ?? ??</value>
+  </data>
+  <data name="AlwaysShowSysTrayIcon" xml:space="preserve">
+    <value>?? ?? ??? ?? ??</value>
+  </data>
+  <data name="AskUpdatesCommandAskLater" xml:space="preserve">
+    <value>??? ?? ??</value>
+  </data>
+  <data name="AskUpdatesCommandCustom" xml:space="preserve">
+    <value>?? ??? ??</value>
+  </data>
+  <data name="AskUpdatesCommandRecommended" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="AskUpdatesContent" xml:space="preserve">
+    <value>{0}? ??? ?? ? ?? ??? ?? ? ??? ????? ???? ??? ? ????. ?? ????? ????? {0}? ???? ?? ????.</value>
+  </data>
+  <data name="AskUpdatesMainInstruction" xml:space="preserve">
+    <value>?? ???? ??</value>
+  </data>
+  <data name="Aspect" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="AutoSaveEvery" xml:space="preserve">
+    <value>?? ?? ?? :</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="_Browse" xml:space="preserve">
+    <value>??(&amp;B)</value>
+  </data>
+  <data name="_Cancel" xml:space="preserve">
+    <value>??(&amp;C)</value>
+  </data>
+  <data name="Change" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="_Close" xml:space="preserve">
+    <value>??(&amp;C)</value>
+  </data>
+  <data name="ButtonDefaultInheritance" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="ButtonDefaultProperties" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="Icon" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="_Import" xml:space="preserve">
+    <value>???(&amp;I)</value>
+  </data>
+  <data name="Inheritance" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="_Launch" xml:space="preserve">
+    <value>??(&amp;L)</value>
+  </data>
+  <data name="ButtonLaunchPutty" xml:space="preserve">
+    <value>PuTTY ??</value>
+  </data>
+  <data name="_Ok" xml:space="preserve">
+    <value>??(&amp;O)</value>
+  </data>
+  <data name="Properties" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="_Scan" xml:space="preserve">
+    <value>??(&amp;S)</value>
+  </data>
+  <data name="_Stop" xml:space="preserve">
+    <value>??(&amp;S)</value>
+  </data>
+  <data name="TestProxy" xml:space="preserve">
+    <value>??? ???</value>
+  </data>
+  <data name="CannotStartPortScan" xml:space="preserve">
+    <value>?? ??? ?? ? ? ????. ??? IP ?? ???.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Connection" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Miscellaneous" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Protocol" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="Redirect" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="CheckFailed" xml:space="preserve">
+    <value>?? ??!</value>
+  </data>
+  <data name="CheckboxAutomaticReconnect" xml:space="preserve">
+    <value>???? ??? ???? ???? ?? ??? ????? (RDP &amp;&amp; ICA ? ??).</value>
+  </data>
+  <data name="CheckboxDoNotShowThisMessageAgain" xml:space="preserve">
+    <value>? ???? ?? ?? ? ?.</value>
+  </data>
+  <data name="CheckboxProxyAuthentication" xml:space="preserve">
+    <value>? ??? ???? ??? ?????</value>
+  </data>
+  <data name="CheckboxPuttyPath" xml:space="preserve">
+    <value>??? ?? PuTTY ?? ?? :</value>
+  </data>
+  <data name="CheckboxReconnectWhenReady" xml:space="preserve">
+    <value>???? ?? ??</value>
+  </data>
+  <data name="CheckboxUpdateUseProxy" xml:space="preserve">
+    <value>??? ??? ???? ??</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="WaitForExit" xml:space="preserve">
+    <value>???? ??</value>
+  </data>
+  <data name="CheckAgain" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="CheckForUpdatesOnStartup" xml:space="preserve">
+    <value>??? ???? ??</value>
+  </data>
+  <data name="CheckNow" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="CheckProperInstallationOfComponentsAtStartup" xml:space="preserve">
+    <value>??? ?? ??? ??? ?????? ??</value>
+  </data>
+  <data name="ChoosePanelBeforeConnecting" xml:space="preserve">
+    <value>?? ?? ?? ??</value>
+  </data>
+  <data name="ClosedPorts" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="CollapseAllFolders" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="Arguments" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Filename" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="CommandExitProgram" xml:space="preserve">
+    <value>?? (&amp;X) {0}</value>
+  </data>
+  <data name="CommandLineArgsCouldNotBeParsed" xml:space="preserve">
+    <value>?? ? ??? ?? ?? ? ? ??!</value>
+  </data>
+  <data name="CommandOpenConnectionFile" xml:space="preserve">
+    <value>?? ?? ??(&amp;O)</value>
+  </data>
+  <data name="_TryAgain" xml:space="preserve">
+    <value>?? ??(&amp;T)</value>
+  </data>
+  <data name="CompatibilityLenovoAutoScrollUtilityDetected" xml:space="preserve">
+    <value>{0}? ????? ???? ??? ?? ??? ????? ??????. ? ????? ??? ??????? ???? ?? ???? {0}.? ??? ???? ? ?????.</value>
+  </data>
+  <data name="CompatibilityProblemDetected" xml:space="preserve">
+    <value>??? ?? ??</value>
+  </data>
+  <data name="ConfigPropertyGridButtonIconClickFailed" xml:space="preserve">
+    <value>btnIcon_Click ??!</value>
+  </data>
+  <data name="ConfigPropertyGridHideItemsFailed" xml:space="preserve">
+    <value>ShowHideGridItems ??!</value>
+  </data>
+  <data name="ConfigPropertyGridMenuClickFailed" xml:space="preserve">
+    <value>IconMenu_Click ??!</value>
+  </data>
+  <data name="ConfigPropertyGridObjectFailed" xml:space="preserve">
+    <value>?? ??? ???? ??!</value>
+  </data>
+  <data name="ConfigPropertyGridSetHostStatusFailed" xml:space="preserve">
+    <value>SetHostStatus ??!</value>
+  </data>
+  <data name="ConfigPropertyGridValueFailed" xml:space="preserve">
+    <value>pGrid_PopertyValueChanged ??!</value>
+  </data>
+  <data name="ConfigUiLoadFailed" xml:space="preserve">
+    <value>?? UI ?? ??!</value>
+  </data>
+  <data name="ConfirmCloseConnectionPanelMainInstruction" xml:space="preserve">
+    <value>??? ??????? "{0}"? ?? ? ?? ??? ????.</value>
+  </data>
+  <data name="ConfirmDeleteExternalTool" xml:space="preserve">
+    <value>?? ??? ?? ?????? "{0}"?</value>
+  </data>
+  <data name="ConfirmDeleteExternalToolMultiple" xml:space="preserve">
+    <value>??? ?? ??? ?? ?????? "{0}"?</value>
+  </data>
+  <data name="ConfirmDeleteNodeConnection" xml:space="preserve">
+    <value>??? ?? ?????? "{0}"?</value>
+  </data>
+  <data name="ConfirmDeleteNodeFolder" xml:space="preserve">
+    <value>??? ? ??? ?? ?????? "{0}"?</value>
+  </data>
+  <data name="ConfirmDeleteNodeFolderNotEmpty" xml:space="preserve">
+    <value>??? ?? ?????? "{0}"? ?? ? ?? ?? ?? ??? ?????.</value>
+  </data>
+  <data name="ConfirmExitMainInstruction" xml:space="preserve">
+    <value>???? ?? ??? ????????</value>
+  </data>
+  <data name="ConfirmResetLayout" xml:space="preserve">
+    <value>?? ???? ??? ??? ???????</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ConnectInFullscreen" xml:space="preserve">
+    <value>?? ?? ???? ??</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>?? ? ...</value>
+  </data>
+  <data name="ConnectionEventConnected" xml:space="preserve">
+    <value>???? ??? ??</value>
+  </data>
+  <data name="ConnectionEventConnectedDetail" xml:space="preserve">
+    <value>??? "{2}"? ??? "{1}"? ?? "{0}"? ?? (?? : "{3}", ??? ?? : "{4}")</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>?? ??!</value>
+  </data>
+  <data name="ConnectionEventErrorOccured" xml:space="preserve">
+    <value>???? ??? ?? ??.</value>
+  </data>
+  <data name="ConnectionOpenFailed" xml:space="preserve">
+    <value>?? ??? ??????!</value>
+  </data>
+  <data name="ConnectionOpenFailedNoHostname" xml:space="preserve">
+    <value>??? ? ? ???? : ??? ?? ??? ??!</value>
+  </data>
+  <data name="Connections" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ConnectionSetDefaultPortFailed" xml:space="preserve">
+    <value>?? ??? ??? ? ????!</value>
+  </data>
+  <data name="ConnectionsFileBackupFailed" xml:space="preserve">
+    <value>?? ??? ??? ?? ? ? ????!</value>
+  </data>
+  <data name="ConnectionsFileCouldNotBeLoaded" xml:space="preserve">
+    <value>?? ??? "{0}"? ?? ? ? ????!</value>
+  </data>
+  <data name="ConnectionsFileCouldNotBeLoadedNew" xml:space="preserve">
+    <value>?? ??? "{0}"? ?? ? ? ????!
+??? ?? ??? ?? ??.</value>
+  </data>
+  <data name="ConnectionsFileCouldNotSaveAs" xml:space="preserve">
+    <value>"{0}"? ?? ??? ??? ? ????!</value>
+  </data>
+  <data name="ConnectNoCredentials" xml:space="preserve">
+    <value>?? ???? ??</value>
+  </data>
+  <data name="ConnectToConsoleSession" xml:space="preserve">
+    <value>??? ??? ??</value>
+  </data>
+  <data name="ConnectWithOptions" xml:space="preserve">
+    <value>?? (?? ??) </value>
+  </data>
+  <data name="ConnenctionClosedByUser" xml:space="preserve">
+    <value>??? {2}?(?) {1} ?? {0}? ??.</value>
+  </data>
+  <data name="ConnenctionCloseEvent" xml:space="preserve">
+    <value>?? ??? ??.</value>
+  </data>
+  <data name="ConnenctionCloseEventFailed" xml:space="preserve">
+    <value>?? ??? ?? ??.</value>
+  </data>
+  <data name="CouldNotCreateNewConnectionsFile" xml:space="preserve">
+    <value>??? ?? ??? ?? ? ? ????!</value>
+  </data>
+  <data name="CouldNotFindToolStripInFilteredPropertyGrid" xml:space="preserve">
+    <value>FilteredPropertyGrid??? ToolStrip ???? ?? ? ????.</value>
+  </data>
+  <data name="Detect" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="DontConnectToConsoleSession" xml:space="preserve">
+    <value>?? ??? ???? ??</value>
+  </data>
+  <data name="DontConnectWhenAuthFails" xml:space="preserve">
+    <value>??? ???? ???? ??</value>
+  </data>
+  <data name="DoubleClickTabClosesIt" xml:space="preserve">
+    <value>?? ???? ? ??</value>
+  </data>
+  <data name="DownloadAndInstall" xml:space="preserve">
+    <value>???? ? ??</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="EmptyPasswordContinue" xml:space="preserve">
+    <value>??? ???? ?? ?? ???????</value>
+  </data>
+  <data name="EmptyUsernamePasswordDomainFields" xml:space="preserve">
+    <value>? ??? ??, ???? ?? ??? ??? ?? ??? ?? :</value>
+  </data>
+  <data name="EncryptCompleteConnectionFile" xml:space="preserve">
+    <value>?? ??? ??? ???</value>
+  </data>
+  <data name="LastIp" xml:space="preserve">
+    <value>?? IP</value>
+  </data>
+  <data name="LastPort" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="ErrorAddExternalToolsToToolBarFailed" xml:space="preserve">
+    <value>AddExternalToolsToToolBar (frmMain)? ??. {0}</value>
+  </data>
+  <data name="ErrorAddFolderFailed" xml:space="preserve">
+    <value>AddFolder (UI.Window.ConnectionTreeWindow)? ??. {0}</value>
+  </data>
+  <data name="ErrorBadDatabaseVersion" xml:space="preserve">
+    <value>?????? ?? {0}? (?)? ??? {1}? ???? ????.</value>
+  </data>
+  <data name="ErrorConnectionListSaveFailed" xml:space="preserve">
+    <value>?? ??? ??? ? ????.</value>
+  </data>
+  <data name="ErrorCouldNotLaunchPutty" xml:space="preserve">
+    <value>PuTTY? ??? ? ????.</value>
+  </data>
+  <data name="ErrorDecryptionFailed" xml:space="preserve">
+    <value>?? ??? ??. {0}</value>
+  </data>
+  <data name="ErrorEncryptionFailed" xml:space="preserve">
+    <value>???? ??. {0}</value>
+  </data>
+  <data name="Errors" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ErrorStartupConnectionFileLoad" xml:space="preserve">
+    <value>?? ?? ????? ? ? ????. {0} {0} {2} {0} {3} {0} {0} ??? ??? ???? ?? {1}? ?????.</value>
+  </data>
+  <data name="ErrorVerifyDatabaseVersionFailed" xml:space="preserve">
+    <value>VerifyDatabaseVersion (Config.Connections.Save)? ??. {0}</value>
+  </data>
+  <data name="ExpandAllFolders" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="Experimental" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="ExportEverything" xml:space="preserve">
+    <value>?? ?? ????</value>
+  </data>
+  <data name="ExportFile" xml:space="preserve">
+    <value>?? ????</value>
+  </data>
+  <data name="ExportItems" xml:space="preserve">
+    <value>?? ????</value>
+  </data>
+  <data name="ExportProperties" xml:space="preserve">
+    <value>?? ????</value>
+  </data>
+  <data name="ExportSelectedConnection" xml:space="preserve">
+    <value>?? ??? ?? ????</value>
+  </data>
+  <data name="ExportSelectedFolder" xml:space="preserve">
+    <value>?? ??? ?? ????</value>
+  </data>
+  <data name="_ExportToFile" xml:space="preserve">
+    <value>?? ????(&amp;E)</value>
+  </data>
+  <data name="ExternalToolDefaultName" xml:space="preserve">
+    <value>??? ?? ??</value>
+  </data>
+  <data name="FileFormat" xml:space="preserve">
+    <value>?? ??(&amp;F):</value>
+  </data>
+  <data name="FilterAll" xml:space="preserve">
+    <value>?? ?? (*.*)</value>
+  </data>
+  <data name="FilterAllImportable" xml:space="preserve">
+    <value>??? ??? ?? ??</value>
+  </data>
+  <data name="FilterApplication" xml:space="preserve">
+    <value>?? ???? ?? (*.exe)</value>
+  </data>
+  <data name="FiltermRemoteCSV" xml:space="preserve">
+    <value>mRemote CSV ?? (*.csv)</value>
+  </data>
+  <data name="FiltermRemoteXML" xml:space="preserve">
+    <value>mRemote XML ?? (*.XML)</value>
+  </data>
+  <data name="FilterPuttyConnectionManager" xml:space="preserve">
+    <value>PuTTY ?? ??? ??</value>
+  </data>
+  <data name="FilterRdgFiles" xml:space="preserve">
+    <value>?? ???? ?? ??? ?? (*.rdg)</value>
+  </data>
+  <data name="FilterRDP" xml:space="preserve">
+    <value>RDP ?? (*.rdp)</value>
+  </data>
+  <data name="FormatInherit" xml:space="preserve">
+    <value>{0} ??</value>
+  </data>
+  <data name="FormatInheritDescription" xml:space="preserve">
+    <value>?? ? ??? ?? ?? : {0}</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>Free</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="GetConnectionInfoFromXmlFailed" xml:space="preserve">
+    <value>"{1}"?? "{0}"? ?? ?? ??????? ? ??? ??. {2}</value>
+  </data>
+  <data name="GroupboxAutomaticReconnect" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="ExternalToolProperties" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="Http" xml:space="preserve">
+    <value>HTTP</value>
+  </data>
+  <data name="HttpConnectFailed" xml:space="preserve">
+    <value>HTTP ?? ??!</value>
+  </data>
+  <data name="HttpConnectionFailed" xml:space="preserve">
+    <value>??? HTTP ??? ?? ? ????!</value>
+  </data>
+  <data name="HttpDocumentTileChangeFailed" xml:space="preserve">
+    <value>HTTP ?? ?? ?? ??!</value>
+  </data>
+  <data name="HttpInternetExplorer" xml:space="preserve">
+    <value>??? ?????</value>
+  </data>
+  <data name="Https" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="HttpSetPropsFailed" xml:space="preserve">
+    <value>HTTP Props ??? ??!</value>
+  </data>
+  <data name="IdentifyQuickConnectTabs" xml:space="preserve">
+    <value>"??"???? ???? ?? ?? ?? ??????.</value>
+  </data>
+  <data name="ImportAD" xml:space="preserve">
+    <value>Active Directory?? ?? ??</value>
+  </data>
+  <data name="ImportFileFailedContent" xml:space="preserve">
+    <value>"{0}"??? ?? ?? ? ??? ??????.</value>
+  </data>
+  <data name="ImportFromFile" xml:space="preserve">
+    <value>???? ?? ??(&amp;F) ...</value>
+  </data>
+  <data name="ImportPortScan" xml:space="preserve">
+    <value>?? ???? ?? ??</value>
+  </data>
+  <data name="Informations" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="IntAppDisposeFailed" xml:space="preserve">
+    <value>Dispose of Int App process failed!</value>
+  </data>
+  <data name="IntAppFocusFailed" xml:space="preserve">
+    <value>Int App Focus Failed!</value>
+  </data>
+  <data name="IntAppHandle" xml:space="preserve">
+    <value>Int App Handle: {0}</value>
+  </data>
+  <data name="IntAppKillFailed" xml:space="preserve">
+    <value>Killing Int App Process failed!</value>
+  </data>
+  <data name="IntAppResizeFailed" xml:space="preserve">
+    <value>Int App Resize failed!</value>
+  </data>
+  <data name="IntAppStuff" xml:space="preserve">
+    <value>--- IntApp Stuff ---</value>
+  </data>
+  <data name="IntAppTitle" xml:space="preserve">
+    <value>Int App Title: {0}</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>??:</value>
+  </data>
+  <data name="ClosingConnections" xml:space="preserve">
+    <value>??? ?? ? :</value>
+  </data>
+  <data name="DisplayName" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="Domain" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="Hostname" xml:space="preserve">
+    <value>??? ?? :</value>
+  </data>
+  <data name="PortableEdition" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="PuttySessionsConfig" xml:space="preserve">
+    <value>PuTTY ??? ?????? ??? ?????:</value>
+  </data>
+  <data name="PuttyTimeout" xml:space="preserve">
+    <value>Maximum PuTTY and integrated external tools wait time:</value>
+  </data>
+  <data name="ReleasedUnderGPL" xml:space="preserve">
+    <value>GNU ?? ?? ?? ??? (GPL)</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>?</value>
+  </data>
+  <data name="SelectPanel" xml:space="preserve">
+    <value>?? ???? ??? ????? ?? ???? ???? ? ??? ??????. ??? ???? ??????.</value>
+  </data>
+  <data name="ServerStatus" xml:space="preserve">
+    <value>?? ?? :</value>
+  </data>
+  <data name="Database" xml:space="preserve">
+    <value>??? ???:</value>
+  </data>
+  <data name="Verify" xml:space="preserve">
+    <value>??:</value>
+  </data>
+  <data name="LanguageString" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="LanguageDefault" xml:space="preserve">
+    <value>(?? ??)</value>
+  </data>
+  <data name="LanguageRestartRequired" xml:space="preserve">
+    <value>?? ?? ??? ?? ??? {0}? ?? ???????.</value>
+  </data>
+  <data name="LoadFromSqlFailed" xml:space="preserve">
+    <value>SQL?? ?? ??</value>
+  </data>
+  <data name="LoadFromSqlFailedContent" xml:space="preserve">
+    <value>?? ??? SQL ???? ?? ? ? ????.</value>
+  </data>
+  <data name="LoadFromXmlFailed" xml:space="preserve">
+    <value>XML?? ?? ??!</value>
+  </data>
+  <data name="LocalFile" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="LocalFileDoesNotExist" xml:space="preserve">
+    <value>?? ??? ???? ????!</value>
+  </data>
+  <data name="AddConnectionPanel" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="MenuItem_CheckForUpdates" xml:space="preserve">
+    <value>???? ??</value>
+  </data>
+  <data name="Config" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ConnectionPanels" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="CtrlAltDel" xml:space="preserve">
+    <value>Ctrl-Alt-Del</value>
+  </data>
+  <data name="CtrlEsc" xml:space="preserve">
+    <value>Ctrl-Esc</value>
+  </data>
+  <data name="DeleteExternalTool" xml:space="preserve">
+    <value>?? ??? ?? ...</value>
+  </data>
+  <data name="MenuItem_Donate" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="DuplicateTab" xml:space="preserve">
+    <value>?? ?</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="ExternalToolsToolbar" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="_File" xml:space="preserve">
+    <value>??(&amp;F)</value>
+  </data>
+  <data name="_Help" xml:space="preserve">
+    <value>???(&amp;H)</value>
+  </data>
+  <data name="MenuItem_HelpContents" xml:space="preserve">
+    <value>mRemoteNG ???</value>
+  </data>
+  <data name="LaunchExternalTool" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="NewConnectionFile" xml:space="preserve">
+    <value>? ?? ??</value>
+  </data>
+  <data name="NewExternalTool" xml:space="preserve">
+    <value>??? ?? ??</value>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="CopyAll" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="DeleteAll" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="OpenConnectionFile" xml:space="preserve">
+    <value>?? ?? ?? ...</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="PortScan" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="QuickConnectToolbar" xml:space="preserve">
+    <value>?? ?? ?? ??</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="RefreshScreen" xml:space="preserve">
+    <value>?? ?? ?? (VNC)</value>
+  </data>
+  <data name="RenameTab" xml:space="preserve">
+    <value>? ?? ???</value>
+  </data>
+  <data name="MenuItem_ReportIssue" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="ResetLayout" xml:space="preserve">
+    <value>???? ???</value>
+  </data>
+  <data name="SaveConnectionFile" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="SaveConnectionFileAs" xml:space="preserve">
+    <value>?? ?? ?? ???? ?? ...</value>
+  </data>
+  <data name="SendSpecialKeys" xml:space="preserve">
+    <value>?? ? ??? (VNC)</value>
+  </data>
+  <data name="ShowHelpText" xml:space="preserve">
+    <value>??? ??? ?? (&amp;H)</value>
+  </data>
+  <data name="ShowText" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="SmartSize" xml:space="preserve">
+    <value>SmartSize (RDP / VNC)</value>
+  </data>
+  <data name="SshFileTransfer" xml:space="preserve">
+    <value>SSH ?? ??</value>
+  </data>
+  <data name="StartChat" xml:space="preserve">
+    <value>?? ?? (VNC)</value>
+  </data>
+  <data name="MenuItem_SupportForum" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="_Tools" xml:space="preserve">
+    <value>??(&amp;T)</value>
+  </data>
+  <data name="TransferFile" xml:space="preserve">
+    <value>?? ?? (SSH)</value>
+  </data>
+  <data name="_View" xml:space="preserve">
+    <value>??(&amp;V)</value>
+  </data>
+  <data name="ViewOnly" xml:space="preserve">
+    <value>?? ?? (VNC)</value>
+  </data>
+  <data name="MenuItem_Website" xml:space="preserve">
+    <value>? ???</value>
+  </data>
+  <data name="MinimizeToSysTray" xml:space="preserve">
+    <value>?? ?? ???</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="MremoteNgCsv" xml:space="preserve">
+    <value>mRemoteNG CSV</value>
+  </data>
+  <data name="MremoteNgXml" xml:space="preserve">
+    <value>mRemoteNG XML</value>
+  </data>
+  <data name="MyCurrentWindowsCreds" xml:space="preserve">
+    <value>? ?? ?? ?? (Windows ??? ??)</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="NewConnection" xml:space="preserve">
+    <value>? ??</value>
+  </data>
+  <data name="NewFolder" xml:space="preserve">
+    <value>? ??</value>
+  </data>
+  <data name="NewPanel" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="NewTitle" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="NoCompression" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="NoExtAppDefined" xml:space="preserve">
+    <value>No Ext. App specified.</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="NoSmartSize" xml:space="preserve">
+    <value>No SmartSize</value>
+  </data>
+  <data name="NoUpdateAvailable" xml:space="preserve">
+    <value>?? ??? ????? ????.</value>
+  </data>
+  <data name="OldConffile" xml:space="preserve">
+    <value>?? ?? ??? mRemote? ???? ?? ? ?? ?????????? ??? ??? ??? ? ????.
+??? ??? ???? ? ?? ??? ?????!</value>
+  </data>
+  <data name="OpenNewTabRight" xml:space="preserve">
+    <value>?? ??? ?? ???? ? ?? ??</value>
+  </data>
+  <data name="OpenPorts" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="OptionsProxyTesting" xml:space="preserve">
+    <value>??? ...</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="_Delete" xml:space="preserve">
+    <value>??(&amp;D)</value>
+  </data>
+  <data name="_New" xml:space="preserve">
+    <value>???(&amp;N)</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="PasswordProtect" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="PasswordStatusMustMatch" xml:space="preserve">
+    <value>? ??? ???????.</value>
+  </data>
+  <data name="PasswordStatusTooShort" xml:space="preserve">
+    <value>??? 3 ? ????????.</value>
+  </data>
+  <data name="PleaseFillAllFields" xml:space="preserve">
+    <value>?? ???? ?????.</value>
+  </data>
+  <data name="PortScanComplete" xml:space="preserve">
+    <value>?? ?? ??.</value>
+  </data>
+  <data name="PortScanCouldNotLoadPanel" xml:space="preserve">
+    <value>?? ?? ??? ?? ? ? ????!</value>
+  </data>
+  <data name="PropertyDescriptionHostnameIp" xml:space="preserve">
+    <value>??? ??? ?? ?? IP? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionAll" xml:space="preserve">
+    <value>?? ?? ??? ?????.</value>
+  </data>
+  <data name="PropertyDescriptionAuthenticationLevel" xml:space="preserve">
+    <value>? ???? ??? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionAuthenticationMode" xml:space="preserve">
+    <value>VNC ??? ?? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionAutomaticResize" xml:space="preserve">
+    <value>? ??? ??? ? ?? ?? ?? ??? ?? ? ? ???? ??? ??? ???? ??? ??????. RDC 8.0 ??? ?????.</value>
+  </data>
+  <data name="PropertyDescriptionCacheBitmaps" xml:space="preserve">
+    <value>?? ? ?? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionColors" xml:space="preserve">
+    <value>??? ? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionCompression" xml:space="preserve">
+    <value>??? ?? ?? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionDescription" xml:space="preserve">
+    <value>??? ???? ?? ?? ? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionDisplayThemes" xml:space="preserve">
+    <value>?? ???? ??? ????? "?"? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionDisplayWallpaper" xml:space="preserve">
+    <value>?? ???? ?? ??? ????? "?"? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionDomain" xml:space="preserve">
+    <value>???? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionEnableDesktopComposition" xml:space="preserve">
+    <value>?? ?? ??? ???? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionEnableFontSmoothing" xml:space="preserve">
+    <value>?? ??? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionEncoding" xml:space="preserve">
+    <value>??? ??? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionExternalTool" xml:space="preserve">
+    <value>??? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionExternalToolAfter" xml:space="preserve">
+    <value>?? ????? ?? ?? ? ??? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionExternalToolBefore" xml:space="preserve">
+    <value>?? ???? ???? ?? ??? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionIcon" xml:space="preserve">
+    <value>???? ??? ? ?? ? ???? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionLoadBalanceInfo" xml:space="preserve">
+    <value>?? ??? ???? ??? ??? ???? ? ????? ?? ?? ??? ?????.</value>
+  </data>
+  <data name="PropertyDescriptionMACAddress" xml:space="preserve">
+    <value>?? ???? ????? ?? ?? ???? MAC ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionName" xml:space="preserve">
+    <value>?? ??? ?? ? ?????.</value>
+  </data>
+  <data name="PropertyDescriptionPanel" xml:space="preserve">
+    <value>??? ??? ??? ??.</value>
+  </data>
+  <data name="PropertyDescriptionPassword" xml:space="preserve">
+    <value>?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionPort" xml:space="preserve">
+    <value>??? ????? ???? ??? ??.</value>
+  </data>
+  <data name="PropertyDescriptionProtocol" xml:space="preserve">
+    <value>mRemoteNG? ???? ???? ? ?????? ???? ??.</value>
+  </data>
+  <data name="PropertyDescriptionPuttySession" xml:space="preserve">
+    <value>??? ??? PuTTY ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayDomain" xml:space="preserve">
+    <value>???? RD ????? ??? ???? ?? ???? ??? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayHostname" xml:space="preserve">
+    <value>?? ???? ????? ??? ??? ??? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRdpGatewayUsageMethod" xml:space="preserve">
+    <value>RD ????? (?? ???? ?????) ??? ?????? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayUseConnectionCredentials" xml:space="preserve">
+    <value>??? ??? ??? ?? ? ??? ???? ?????? ????? ??? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayUsername" xml:space="preserve">
+    <value>???? RD ????? ??? ???? ?? ???? ??? ??? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRedirectDrives" xml:space="preserve">
+    <value>?? ??? ????? ?? ???? ???? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRedirectKeys" xml:space="preserve">
+    <value>? ?? (? : Alt-Tab)? ?? ???? ????????? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRedirectPorts" xml:space="preserve">
+    <value>?? ?? (? : com, parallel)? ?? ???? ???? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRedirectPrinters" xml:space="preserve">
+    <value>?? ???? ?? ???? ???? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRedirectSmartCards" xml:space="preserve">
+    <value>?? ????? ?? ??? ??? ??? ? ?????? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRedirectSounds" xml:space="preserve">
+    <value>?? ???? ?????? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionRenderingEngine" xml:space="preserve">
+    <value>HTML? ???? ? ??? ??? ??? ?? ? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionResolution" xml:space="preserve">
+    <value>? ??? ??? ??? ?? ??? ??.</value>
+  </data>
+  <data name="PropertyDescriptionSmartSizeMode" xml:space="preserve">
+    <value>??? SmartSize ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionUseConsoleSession" xml:space="preserve">
+    <value>?? ???? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionUseCredSsp" xml:space="preserve">
+    <value>?? ??? ?? ??? CredSSP (Credential Security Support Provider)? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionUser1" xml:space="preserve">
+    <value>??? ??? ??? ???? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionUsername" xml:space="preserve">
+    <value>??? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionViewOnly" xml:space="preserve">
+    <value>???? ???? ?? ??? ????? "?"? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyAddress" xml:space="preserve">
+    <value>??? ??? ?? ??.</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyPassword" xml:space="preserve">
+    <value>??? ????? ????? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyPort" xml:space="preserve">
+    <value>??? ??? ???? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyType" xml:space="preserve">
+    <value>???? ???? VNC ??? ????? ?? ?? ??? ??????.</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyUsername" xml:space="preserve">
+    <value>??? ????? ??? ??? ??????.</value>
+  </data>
+  <data name="HostnameIp" xml:space="preserve">
+    <value>??? ?? / IP</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="AuthenticationLevel" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="AuthenticationMode" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="AutomaticResize" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="CacheBitmaps" xml:space="preserve">
+    <value>?? ?? ?</value>
+  </data>
+  <data name="Colors" xml:space="preserve">
+    <value>?</value>
+  </data>
+  <data name="Compression" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="DisplayThemes" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="DisplayWallpaper" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="EnableDesktopComposition" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="FontSmoothing" xml:space="preserve">
+    <value>?? ???</value>
+  </data>
+  <data name="Encoding" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="ExternalTool" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="ExternalToolAfter" xml:space="preserve">
+    <value>External Tool After</value>
+  </data>
+  <data name="ExternalToolBefore" xml:space="preserve">
+    <value>External Tool Before</value>
+  </data>
+  <data name="LoadBalanceInfo" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="MacAddress" xml:space="preserve">
+    <value>MAC ??</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Panel" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="PuttySession" xml:space="preserve">
+    <value>PuTTY ??</value>
+  </data>
+  <data name="RdpGatewayDomain" xml:space="preserve">
+    <value>????? ???</value>
+  </data>
+  <data name="RdpGatewayHostname" xml:space="preserve">
+    <value>????? ??? ??</value>
+  </data>
+  <data name="RdpGatewayPassword" xml:space="preserve">
+    <value>?? ???? ????? ??</value>
+  </data>
+  <data name="RdpGatewayUsageMethod" xml:space="preserve">
+    <value>????? ??</value>
+  </data>
+  <data name="RdpGatewayUseConnectionCredentials" xml:space="preserve">
+    <value>????? ?? ??</value>
+  </data>
+  <data name="RdpGatewayUsername" xml:space="preserve">
+    <value>????? ??? ??</value>
+  </data>
+  <data name="DiskDrives" xml:space="preserve">
+    <value>??? ????</value>
+  </data>
+  <data name="RedirectKeys" xml:space="preserve">
+    <value>? ??</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Printers" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="Sounds" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="RenderingEngine" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="SmartSizeMode" xml:space="preserve">
+    <value>SmartSize ??</value>
+  </data>
+  <data name="UseConsoleSession" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="UseCredSsp" xml:space="preserve">
+    <value>CredSSP ??</value>
+  </data>
+  <data name="UserField" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="ProxyAddress" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="ProxyPassword" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="ProxyPort" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="ProxyType" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="ProxyUsername" xml:space="preserve">
+    <value>??? ??? ??</value>
+  </data>
+  <data name="ProtocolEventDisconnected" xml:space="preserve">
+    <value>???? ??? ??? ??????.
+???:
+{0}</value>
+  </data>
+  <data name="ProtocolEventDisconnectFailed" xml:space="preserve">
+    <value>???? ??? ??? ??????.
+{0}</value>
+  </data>
+  <data name="ProtocolToImport" xml:space="preserve">
+    <value>??? ????</value>
+  </data>
+  <data name="ProxyTestFailed" xml:space="preserve">
+    <value>??? ??? ??!</value>
+  </data>
+  <data name="ProxyTestSucceeded" xml:space="preserve">
+    <value>??? ??? ??!</value>
+  </data>
+  <data name="PuttyDisposeFailed" xml:space="preserve">
+    <value>PuTTY ???? ?? ??!</value>
+  </data>
+  <data name="PuttyFocusFailed" xml:space="preserve">
+    <value>???? ??? ? ????!</value>
+  </data>
+  <data name="PuttyHandle" xml:space="preserve">
+    <value>Putty Handle: {0}</value>
+  </data>
+  <data name="PuttyKillFailed" xml:space="preserve">
+    <value>PuTTY ????? ??? ?????!</value>
+  </data>
+  <data name="PanelHandle" xml:space="preserve">
+    <value>?? ?? : {0}</value>
+  </data>
+  <data name="PuttyResizeFailed" xml:space="preserve">
+    <value>PuTTY ?? ?? ??!</value>
+  </data>
+  <data name="PuttySavedSessionsRootName" xml:space="preserve">
+    <value>PuTTY ??? ??</value>
+  </data>
+  <data name="PuttySettings" xml:space="preserve">
+    <value>PuTTY ??</value>
+  </data>
+  <data name="PuttyShowSettingsDialogFailed" xml:space="preserve">
+    <value>PuTTY ?? ?? ??? ???? ?????!</value>
+  </data>
+  <data name="PuttyStuff" xml:space="preserve">
+    <value>--- PuTTY Stuff ---</value>
+  </data>
+  <data name="PuttyTitle" xml:space="preserve">
+    <value>PuTTY ??? : {0}</value>
+  </data>
+  <data name="Quick" xml:space="preserve">
+    <value>?? : {0}</value>
+  </data>
+  <data name="QuickConnect" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="QuickConnectAddFailed" xml:space="preserve">
+    <value>?? ?? ?? ??!</value>
+  </data>
+  <data name="QuickConnectFailed" xml:space="preserve">
+    <value>?? ?? ??? ??</value>
+  </data>
+  <data name="_CloseWarnAll" xml:space="preserve">
+    <value>?? ??? ?? (&amp;A)</value>
+  </data>
+  <data name="RadioCloseWarnExit" xml:space="preserve">
+    <value>mRemoteNG? ?? ? ?? ??(&amp;X)</value>
+  </data>
+  <data name="RadioCloseWarnMultiple" xml:space="preserve">
+    <value>?? ??? ?? ?? ??(&amp;M)</value>
+  </data>
+  <data name="RadioCloseWarnNever" xml:space="preserve">
+    <value>??? ?? ? ? ???? ??(&amp;N)</value>
+  </data>
+  <data name="Raw" xml:space="preserve">
+    <value>RAW</value>
+  </data>
+  <data name="Rdp" xml:space="preserve">
+    <value>RDP</value>
+  </data>
+  <data name="Rdp16777216Colors" xml:space="preserve">
+    <value>16,777,216 ? (24 ??)</value>
+  </data>
+  <data name="Rdp256Colors" xml:space="preserve">
+    <value>256 ? (8 ??)</value>
+  </data>
+  <data name="Rdp32768Colors" xml:space="preserve">
+    <value>32768 ? (15 ??)</value>
+  </data>
+  <data name="Rdp4294967296Colors" xml:space="preserve">
+    <value>16,777,216 ? (32 ??)</value>
+  </data>
+  <data name="Rdp65536Colors" xml:space="preserve">
+    <value>65536 ? (16 ??)</value>
+  </data>
+  <data name="RdpControlCreationFailed" xml:space="preserve">
+    <value>RDP ???? ?? ? ????. mRemoteNG ?? ??? ??????.</value>
+  </data>
+  <data name="DisableCursorBlinking" xml:space="preserve">
+    <value>?? ??? ??</value>
+  </data>
+  <data name="DisableCursorShadow" xml:space="preserve">
+    <value>?? ??? ??</value>
+  </data>
+  <data name="DisableFullWindowDrag" xml:space="preserve">
+    <value>?? ? ?? ??</value>
+  </data>
+  <data name="DisableMenuAnimations" xml:space="preserve">
+    <value>?? ????? ??</value>
+  </data>
+  <data name="RdpDisconnectFailed" xml:space="preserve">
+    <value>RDP ?? ?? ??, ?? ??!</value>
+  </data>
+  <data name="RdpErrorCode1" xml:space="preserve">
+    <value>?? ?? ?? 1.</value>
+  </data>
+  <data name="RdpErrorCode2" xml:space="preserve">
+    <value>?? ?? ?? 2.</value>
+  </data>
+  <data name="RdpErrorCode3" xml:space="preserve">
+    <value>?? ?? ?? 3. ??? ??? ????.</value>
+  </data>
+  <data name="RdpErrorCode4" xml:space="preserve">
+    <value>?? ?? ?? 4.</value>
+  </data>
+  <data name="RdpErrorConnection" xml:space="preserve">
+    <value>????? ?? ?? ?? ? ??? ??? ??????.</value>
+  </data>
+  <data name="RdpErrorGetFailure" xml:space="preserve">
+    <value>GetError ?? (FatalErrors)</value>
+  </data>
+  <data name="RdpErrorOutOfMemory" xml:space="preserve">
+    <value>??? ?? ??? ??????.</value>
+  </data>
+  <data name="RdpErrorUnknown" xml:space="preserve">
+    <value>? ??? ??? ??????.</value>
+  </data>
+  <data name="RdpErrorWindowCreation" xml:space="preserve">
+    <value>? ?? ??? ??????.</value>
+  </data>
+  <data name="RdpErrorWinsock" xml:space="preserve">
+    <value>Winsock ??? ?????.</value>
+  </data>
+  <data name="FitToPanel" xml:space="preserve">
+    <value>?? ???</value>
+  </data>
+  <data name="RdpFocusFailed" xml:space="preserve">
+    <value>RDP ?? ??!</value>
+  </data>
+  <data name="RdpGatewayIsSupported" xml:space="preserve">
+    <value>RD ?????? ?????.</value>
+  </data>
+  <data name="RdpGatewayNotSupported" xml:space="preserve">
+    <value>RD ?????? ???? ????!</value>
+  </data>
+  <data name="RdpReconnectCount" xml:space="preserve">
+    <value>RDP ? ?? ? :</value>
+  </data>
+  <data name="RdpSetAuthenticationLevelFailed" xml:space="preserve">
+    <value>RDP SetAuthenticationLevel ??!</value>
+  </data>
+  <data name="RdpSetConsoleSessionFailed" xml:space="preserve">
+    <value>RDP SetUseConsoleSession ??!</value>
+  </data>
+  <data name="RdpSetConsoleSwitch" xml:space="preserve">
+    <value>RDC {0}? ?? ?? ??? ?? ????.</value>
+  </data>
+  <data name="RdpSetCredentialsFailed" xml:space="preserve">
+    <value>RDP setCredentials ??!</value>
+  </data>
+  <data name="RdpSetEventHandlersFailed" xml:space="preserve">
+    <value>RDP SetEventHandlers ??!</value>
+  </data>
+  <data name="RdpSetGatewayFailed" xml:space="preserve">
+    <value>RDP SetRDGateway ??!</value>
+  </data>
+  <data name="RdpSetPerformanceFlagsFailed" xml:space="preserve">
+    <value>RDP SetPerformanceFlags ??!</value>
+  </data>
+  <data name="RdpSetPortFailed" xml:space="preserve">
+    <value>RDP SetPort ??!</value>
+  </data>
+  <data name="RdpSetPropsFailed" xml:space="preserve">
+    <value>RDP SetProps ??!</value>
+  </data>
+  <data name="RdpSetRedirectionFailed" xml:space="preserve">
+    <value>RDP ?? ???? ??!</value>
+  </data>
+  <data name="RdpSetRedirectKeysFailed" xml:space="preserve">
+    <value>RDP ?? ???? ? ??!</value>
+  </data>
+  <data name="RdpSetResolutionFailed" xml:space="preserve">
+    <value>RDP ??? ?? ??!</value>
+  </data>
+  <data name="RdpSoundBringToThisComputer" xml:space="preserve">
+    <value>??? ?? ??</value>
+  </data>
+  <data name="DoNotPlay" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="RdpSoundLeaveAtRemoteComputer" xml:space="preserve">
+    <value>?? ??? ???</value>
+  </data>
+  <data name="RdpToggleFullscreenFailed" xml:space="preserve">
+    <value>RDP ???? ?? ??!</value>
+  </data>
+  <data name="RdpToggleSmartSizeFailed" xml:space="preserve">
+    <value>RDP SmartSize ?? ??!</value>
+  </data>
+  <data name="ReconnectAtStartup" xml:space="preserve">
+    <value>??? ??? ?? ??? ?? ??</value>
+  </data>
+  <data name="RemoteFile" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="RemoveAll" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>?? ???</value>
+  </data>
+  <data name="Rlogin" xml:space="preserve">
+    <value>Rlogin</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="SaveAll" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="SaveConnectionsFileBeforeOpeningAnother" xml:space="preserve">
+    <value>?? ?? ??????? ?? ?? ?? ??? ?? ???????</value>
+  </data>
+  <data name="SaveImageFilter" xml:space="preserve">
+    <value>Graphics Interchange Format File (.gif) | * .gif | Joint Photographic Experts Group ?? (.jpeg) | * .jpeg | Joint Photographic Experts Group ?? (.jpg) | * .jpg | Portable Network Graphics File (.png) | * .png</value>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>??? ?</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>??? ?</value>
+  </data>
+  <data name="SearchPrompt" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="SendTo" xml:space="preserve">
+    <value>??? ...</value>
+  </data>
+  <data name="SetHostnameLikeDisplayName" xml:space="preserve">
+    <value>??? ???? ??? ??? ? ?? ??? ?? ??? ?? ??</value>
+  </data>
+  <data name="SettingsCouldNotBeSavedOrTrayDispose" xml:space="preserve">
+    <value>??? ????? ?? ??? ???? ??? ? ????!</value>
+  </data>
+  <data name="ShowDescriptionTooltips" xml:space="preserve">
+    <value>?? ??? ?? ?? ??</value>
+  </data>
+  <data name="ShowFullConsFilePath" xml:space="preserve">
+    <value>? ??? ?? ?? ?? ?? ??</value>
+  </data>
+  <data name="ShowLogonInfoOnTabs" xml:space="preserve">
+    <value>? ??? ??? ?? ??</value>
+  </data>
+  <data name="ShowProtocolOnTabs" xml:space="preserve">
+    <value>? ??? ???? ??</value>
+  </data>
+  <data name="SingleClickOnConnectionOpensIt" xml:space="preserve">
+    <value>??? ?? ???? ??</value>
+  </data>
+  <data name="SingleClickOnOpenConnectionSwitchesToIt" xml:space="preserve">
+    <value>?? ???? ?? ??? ? ? ???? ?? ?? ??? ??.</value>
+  </data>
+  <data name="Socks5" xml:space="preserve">
+    <value>Socks 5</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="SortAsc" xml:space="preserve">
+    <value>???? (A-Z)</value>
+  </data>
+  <data name="SortDesc" xml:space="preserve">
+    <value>???? (Z-A)</value>
+  </data>
+  <data name="SQLInfo" xml:space="preserve">
+    <value>??? ??? ??? - ???? - SQL ??? ??????!</value>
+  </data>
+  <data name="SQLServer" xml:space="preserve">
+    <value>SQL ??</value>
+  </data>
+  <data name="SshV1" xml:space="preserve">
+    <value>SSH ?? 1</value>
+  </data>
+  <data name="SshV2" xml:space="preserve">
+    <value>SSH ?? 2</value>
+  </data>
+  <data name="SshBackgroundTransferFailed" xml:space="preserve">
+    <value>SSH ?? ?? ??!</value>
+  </data>
+  <data name="SshTransferFailed" xml:space="preserve">
+    <value>SSH ??? ??????.</value>
+  </data>
+  <data name="FirstIp" xml:space="preserve">
+    <value>?? IP</value>
+  </data>
+  <data name="FirstPort" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="StartupExit" xml:space="preserve">
+    <value>?? / ??</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="SwitchToErrorsAndInfos" xml:space="preserve">
+    <value>?? ???? ???? ?? :</value>
+  </data>
+  <data name="Advanced" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="TabsAndPanels" xml:space="preserve">
+    <value>? &amp; ??</value>
+  </data>
+  <data name="Updates" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="Telnet" xml:space="preserve">
+    <value>Telnet</value>
+  </data>
+  <data name="TheFollowing" xml:space="preserve">
+    <value>?? :</value>
+  </data>
+  <data name="TitleError" xml:space="preserve">
+    <value>?? ({0})</value>
+  </data>
+  <data name="TitleInformation" xml:space="preserve">
+    <value>?? ({0})</value>
+  </data>
+  <data name="TitlePassword" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="TitlePasswordWithName" xml:space="preserve">
+    <value>{0} ????</value>
+  </data>
+  <data name="TitleSelectPanel" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="TitleWarning" xml:space="preserve">
+    <value>?? ({0})</value>
+  </data>
+  <data name="Transfer" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="TryToIntegrate" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="UltraVncRepeater" xml:space="preserve">
+    <value>Ultra VNC Repeater</value>
+  </data>
+  <data name="UltraVNCSCListeningPort" xml:space="preserve">
+    <value>UltraVNC SingleClick port:</value>
+  </data>
+  <data name="UncheckProperties" xml:space="preserve">
+    <value>???? ???? ??? ?? ??????!</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>mRemoteNG?? ????? ?????.</value>
+  </data>
+  <data name="UpdateCheck" xml:space="preserve">
+    <value>mRemoteNG? ????? mRemoteNG ? ???? ???? ????? ?????.</value>
+  </data>
+  <data name="UpdateCheckCompleteFailed" xml:space="preserve">
+    <value>???? ??? ???? ? ? ????.</value>
+  </data>
+  <data name="UpdateDownloadComplete" xml:space="preserve">
+    <value>???? ??!
+mRemoteNG? ?? ???? ??? ?????.</value>
+  </data>
+  <data name="UpdateDownloadCompleteFailed" xml:space="preserve">
+    <value>????? ???? ? ? ????.</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>???? ????? ???? ?? ? ????.</value>
+  </data>
+  <data name="UpdateFrequencyCustom" xml:space="preserve">
+    <value>{0} ???</value>
+  </data>
+  <data name="Daily" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Monthly" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Weekly" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="UpdateGetChangeLogFailed" xml:space="preserve">
+    <value>?? ??? ???? ? ? ????.</value>
+  </data>
+  <data name="UseDifferentUsernameAndPassword" xml:space="preserve">
+    <value>?? ??? ??? ?? ??</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="UseSameUsernameAndPassword" xml:space="preserve">
+    <value>??? ??? ??? ?? ??</value>
+  </data>
+  <data name="UseSmartCard" xml:space="preserve">
+    <value>??? ?? ??</value>
+  </data>
+  <data name="UseSQLServer" xml:space="preserve">
+    <value>SQL Server? ???? ???? ? ??</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Vnc" xml:space="preserve">
+    <value>VNC</value>
+  </data>
+  <data name="VncConnectionDisconnectFailed" xml:space="preserve">
+    <value>VNC ?? ?? ??!</value>
+  </data>
+  <data name="VncRefreshFailed" xml:space="preserve">
+    <value>VNC ?? ?? ?? ??!</value>
+  </data>
+  <data name="VncSendSpecialKeysFailed" xml:space="preserve">
+    <value>VNC ?? ? ??? ??!</value>
+  </data>
+  <data name="VncSetEventHandlersFailed" xml:space="preserve">
+    <value>VNC ??? ??? ?? ??!</value>
+  </data>
+  <data name="VncSetPropsFailed" xml:space="preserve">
+    <value>VNC ?? ??!</value>
+  </data>
+  <data name="VncToggleSmartSizeFailed" xml:space="preserve">
+    <value>VNC SmartSize ?? ??!</value>
+  </data>
+  <data name="VncToggleViewOnlyFailed" xml:space="preserve">
+    <value>VNC ?? ?? ?? ??!</value>
+  </data>
+  <data name="WarnIfAuthFails" xml:space="preserve">
+    <value>?? ??? ??</value>
+  </data>
+  <data name="Warnings" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>?</value>
+  </data>
+  <data name="RdpOverallConnectionTimeout" xml:space="preserve">
+    <value>RDP ?? ?? ??</value>
+  </data>
+  <data name="NodeAlreadyInFolder" xml:space="preserve">
+    <value>? ??? ?? ? ??? ????.</value>
+  </data>
+  <data name="NodeCannotDragOnSelf" xml:space="preserve">
+    <value>??? ??? ??? ? ? ????.</value>
+  </data>
+  <data name="NodeCannotDragParentOnChild" xml:space="preserve">
+    <value>?? ??? ?? ??? ? ? ????.</value>
+  </data>
+  <data name="NodeNotDraggable" xml:space="preserve">
+    <value>? ??? ??? ? ? ????.</value>
+  </data>
+  <data name="EncryptionBlockCipherMode" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="EncryptionEngine" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="TabSecurity" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="EncryptionKeyDerivationIterations" xml:space="preserve">
+    <value>? ?? ?? ??</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="High" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Medium" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="PropertyDescriptionSoundQuality" xml:space="preserve">
+    <value>?????? ???? ??? ?????? : ??, ??, ??</value>
+  </data>
+  <data name="SoundQuality" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="UpdatePortableDownloadComplete" xml:space="preserve">
+    <value>???? ??!</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>????</value>
+  </data>
+  <data name="PropertyDescriptionRDPMinutesToIdleTimeout" xml:space="preserve">
+    <value>???? ??? ?? ?? RDP ??? ?? ????? ?? (?? ?? ?? : 0)</value>
+  </data>
+  <data name="MinutesToIdleTimeout" xml:space="preserve">
+    <value>??(idle) ?</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="ConfirmDeleteCredentialRecord" xml:space="preserve">
+    <value>?? ?? ??? {0}? (?) ?? ???????</value>
+  </data>
+  <data name="PropertyDescriptionRDPAlertIdleTimeout" xml:space="preserve">
+    <value>????? ?? RDP ?? ??? ??? ? ?? ?? ?? ??</value>
+  </data>
+  <data name="PasswordConstainsSpecialCharactersConstraintHint" xml:space="preserve">
+    <value>????? {0} ??? ??? ??????? : {1}</value>
+  </data>
+  <data name="PasswordContainsLowerCaseConstraintHint" xml:space="preserve">
+    <value>????? ??? ???? {0} ????????.</value>
+  </data>
+  <data name="PasswordContainsNumbersConstraint" xml:space="preserve">
+    <value>????? ??? {0} ??? ???????.</value>
+  </data>
+  <data name="PasswordContainsUpperCaseConstraintHint" xml:space="preserve">
+    <value>????? ??? {0} ??? ???? ???????.</value>
+  </data>
+  <data name="PasswordLengthConstraintHint" xml:space="preserve">
+    <value>?? ??? {0}?? {1} ?? ?????.</value>
+  </data>
+  <data name="ChooseLogPath" xml:space="preserve">
+    <value>mRemoteNG ?? ??? ?? ??</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>???</value>
+  </data>
+  <data name="ShowTheseMessageTypes" xml:space="preserve">
+    <value>? ??? ?? ??</value>
+  </data>
+  <data name="LogFilePath" xml:space="preserve">
+    <value>?? ?? ??</value>
+  </data>
+  <data name="LogTheseMessageTypes" xml:space="preserve">
+    <value>? ??? ?? ??</value>
+  </data>
+  <data name="ChoosePath" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="OpenFile" xml:space="preserve">
+    <value>?? ??</value>
+  </data>
+  <data name="UseDefault" xml:space="preserve">
+    <value>??? ??</value>
+  </data>
+  <data name="Logging" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="Popups" xml:space="preserve">
+    <value>??</value>
+  </data>
+  <data name="LogToAppDir" xml:space="preserve">
+    <value>?? ???? ????? ??</value>
+  </data>
+  <data name="AssignedCredential" xml:space="preserve">
+    <value>?? ? ?? ??</value>
+  </data>
+  <data name="Gateway" xml:space="preserve">
+    <value>?????</value>
+  </data>
+  <data name="SaveConsOnExit" xml:space="preserve">
+    <value>??? ?? ??</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  </root>

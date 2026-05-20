@@ -1,0 +1,2460 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="_Browse" xml:space="preserve">
+    <value>浏览(&amp;B)</value>
+  </data>
+  <data name="_Cancel" xml:space="preserve">
+    <value>取消(&amp;C)</value>
+  </data>
+  <data name="_Close" xml:space="preserve">
+    <value>关闭(&amp;C)</value>
+  </data>
+  <data name="_CloseWarnAll" xml:space="preserve">
+    <value>关闭连接时警告我</value>
+  </data>
+  <data name="_Delete" xml:space="preserve">
+    <value>删除(&amp;D)</value>
+  </data>
+  <data name="_ExportToFile" xml:space="preserve">
+    <value>导出到文件(&amp;E)</value>
+  </data>
+  <data name="_File" xml:space="preserve">
+    <value>文件(&amp;F)</value>
+  </data>
+  <data name="_Help" xml:space="preserve">
+    <value>帮助(&amp;H)</value>
+  </data>
+  <data name="_Import" xml:space="preserve">
+    <value>导入(&amp;I)</value>
+  </data>
+  <data name="_Launch" xml:space="preserve">
+    <value>启动(&amp;L)</value>
+  </data>
+  <data name="_New" xml:space="preserve">
+    <value>新建(&amp;N)</value>
+  </data>
+  <data name="_Ok" xml:space="preserve">
+    <value>确定(&amp;O)</value>
+  </data>
+  <data name="_Scan" xml:space="preserve">
+    <value>扫描(&amp;S)</value>
+  </data>
+  <data name="_Sessions" xml:space="preserve">
+    <value>会话(&amp;S)</value>
+  </data>
+  <data name="_Stop" xml:space="preserve">
+    <value>停止(&amp;S)</value>
+  </data>
+  <data name="_Tools" xml:space="preserve">
+    <value>工具(&amp;T)</value>
+  </data>
+  <data name="_TryAgain" xml:space="preserve">
+    <value>重试(&amp;T)</value>
+  </data>
+  <data name="_View" xml:space="preserve">
+    <value>视图(&amp;V)</value>
+  </data>
+  <data name="ACLPermissionsHidden" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="ACLPermissionsReadOnly" xml:space="preserve">
+    <value>只读</value>
+  </data>
+  <data name="ACLPermissionsWriteAllow" xml:space="preserve">
+    <value>写入/允许</value>
+  </data>
+  <data name="ActiveDirectory" xml:space="preserve">
+    <value>Active Directory</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="AddConnectionPanel" xml:space="preserve">
+    <value>添加连接面板</value>
+  </data>
+  <data name="AddNodeFromXmlFailed" xml:space="preserve">
+    <value>AddNodeFromXML 失败！</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>地址</value>
+  </data>
+  <data name="Advanced" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="AdvancedSecurityOptions" xml:space="preserve">
+    <value>高级安全选项</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="AllowOnlySingleInstance" xml:space="preserve">
+    <value>只允许单个应用程序实例运行（需要重启 mRemoteNG）</value>
+  </data>
+  <data name="Always" xml:space="preserve">
+    <value>始终</value>
+  </data>
+  <data name="AlwaysConnectEvenIfAuthFails" xml:space="preserve">
+    <value>即使身份验证失败也始终连接</value>
+  </data>
+  <data name="AlwaysShowConnectionTabs" xml:space="preserve">
+    <value>始终显示连接标签</value>
+  </data>
+  <data name="AlwaysShowPanelSelection" xml:space="preserve">
+    <value>始终显示面板选择</value>
+  </data>
+  <data name="AlwaysShowPanelTabs" xml:space="preserve">
+    <value>始终显示面板标签</value>
+  </data>
+  <data name="AlwaysShowSysTrayIcon" xml:space="preserve">
+    <value>始终显示系统托盘图标</value>
+  </data>
+  <data name="AnyDesk" xml:space="preserve">
+    <value>AnyDesk</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="ApplyDefaultInheritance" xml:space="preserve">
+    <value>应用默认继承</value>
+  </data>
+  <data name="ApplyInheritanceToChildren" xml:space="preserve">
+    <value>将继承应用于子节点</value>
+  </data>
+  <data name="Ard" xml:space="preserve">
+    <value>ARD</value>
+  </data>
+  <data name="Arguments" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="AskUpdatesCommandAskLater" xml:space="preserve">
+    <value>稍后询问</value>
+  </data>
+  <data name="AskUpdatesCommandCustom" xml:space="preserve">
+    <value>自定义更新</value>
+  </data>
+  <data name="AskUpdatesCommandRecommended" xml:space="preserve">
+    <value>推荐的更新</value>
+  </data>
+  <data name="AskUpdatesContent" xml:space="preserve">
+    <value>mRemoteNG 需要定期检查更新。您可以稍后决定或从选项菜单中更改此设置。</value>
+  </data>
+  <data name="AskUpdatesMainInstruction" xml:space="preserve">
+    <value>是否希望 mRemoteNG 定期检查更新？</value>
+  </data>
+  <data name="Aspect" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="AssignedCredential" xml:space="preserve">
+    <value>分配的凭据</value>
+  </data>
+  <data name="AudioCapture" xml:space="preserve">
+    <value>音频捕获</value>
+  </data>
+  <data name="AuthenticationLevel" xml:space="preserve">
+    <value>身份验证级别</value>
+  </data>
+  <data name="AuthenticationMode" xml:space="preserve">
+    <value>身份验证模式</value>
+  </data>
+  <data name="AutomaticReconnectError" xml:space="preserve">
+    <value>自动重新连接失败！</value>
+  </data>
+  <data name="AutomaticResize" xml:space="preserve">
+    <value>自动调整大小</value>
+  </data>
+  <data name="AutoSaveEvery" xml:space="preserve">
+    <value>自动保存间隔</value>
+  </data>
+  <data name="AutoSaveInMinutes" xml:space="preserve">
+    <value>自动保存间隔（分钟）</value>
+  </data>
+  <data name="AvailableVersion" xml:space="preserve">
+    <value>可用版本</value>
+  </data>
+  <data name="btnBrowsePath" xml:space="preserve">
+    <value>浏览...</value>
+  </data>
+  <data name="ButtonDefaultInheritance" xml:space="preserve">
+    <value>默认继承</value>
+  </data>
+  <data name="ButtonDefaultProperties" xml:space="preserve">
+    <value>默认属性</value>
+  </data>
+  <data name="ButtonLaunchPutty" xml:space="preserve">
+    <value>启动 PuTTY</value>
+  </data>
+  <data name="CacheBitmaps" xml:space="preserve">
+    <value>缓存位图</value>
+  </data>
+  <data name="CannotStartPortScan" xml:space="preserve">
+    <value>无法启动端口扫描。请检查主机名/IP。</value>
+  </data>
+  <data name="Change" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="ChangeConnectionResolutionError" xml:space="preserve">
+    <value>更改连接分辨率失败！</value>
+  </data>
+  <data name="Changelog" xml:space="preserve">
+    <value>更新日志</value>
+  </data>
+  <data name="CheckAgain" xml:space="preserve">
+    <value>再次检查</value>
+  </data>
+  <data name="CheckboxAutomaticReconnect" xml:space="preserve">
+    <value>自动重新连接</value>
+  </data>
+  <data name="CheckboxDoNotShowThisMessageAgain" xml:space="preserve">
+    <value>不再显示此消息</value>
+  </data>
+  <data name="CheckboxNoReconnect" xml:space="preserve">
+    <value>断开连接时不重新连接</value>
+  </data>
+  <data name="CheckboxProxyAuthentication" xml:space="preserve">
+    <value>代理需要身份验证</value>
+  </data>
+  <data name="CheckboxPuttyPath" xml:space="preserve">
+    <value>PuTTY 路径</value>
+  </data>
+  <data name="CheckboxReconnectWhenReady" xml:space="preserve">
+    <value>准备就绪时重新连接</value>
+  </data>
+  <data name="CheckboxUpdateUseProxy" xml:space="preserve">
+    <value>使用代理服务器</value>
+  </data>
+  <data name="CheckFailed" xml:space="preserve">
+    <value>检查失败！</value>
+  </data>
+  <data name="CheckForUpdatesOnStartup" xml:space="preserve">
+    <value>启动时检查更新</value>
+  </data>
+  <data name="CheckNow" xml:space="preserve">
+    <value>立即检查</value>
+  </data>
+  <data name="CheckProperInstallationOfComponentsAtStartup" xml:space="preserve">
+    <value>启动时检查组件是否正确安装</value>
+  </data>
+  <data name="ChooseLogPath" xml:space="preserve">
+    <value>选择日志路径</value>
+  </data>
+  <data name="ChoosePanelBeforeConnecting" xml:space="preserve">
+    <value>连接前选择面板</value>
+  </data>
+  <data name="ChoosePath" xml:space="preserve">
+    <value>选择路径</value>
+  </data>
+  <data name="ClearSearchString" xml:space="preserve">
+    <value>清除搜索字符串</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>剪贴板</value>
+  </data>
+  <data name="ClosedPorts" xml:space="preserve">
+    <value>已关闭的端口</value>
+  </data>
+  <data name="CloseToSysTray" xml:space="preserve">
+    <value>关闭到系统托盘</value>
+  </data>
+  <data name="ClosingConnections" xml:space="preserve">
+    <value>正在关闭所有打开的连接...</value>
+  </data>
+  <data name="CollapseAllFolders" xml:space="preserve">
+    <value>折叠所有文件夹</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>颜色</value>
+  </data>
+  <data name="Colors" xml:space="preserve">
+    <value>颜色深度</value>
+  </data>
+  <data name="CommandExitProgram" xml:space="preserve">
+    <value>退出程序</value>
+  </data>
+  <data name="CommandLineArgsCouldNotBeParsed" xml:space="preserve">
+    <value>命令行参数无法解析！</value>
+  </data>
+  <data name="CommandOpenConnectionFile" xml:space="preserve">
+    <value>打开连接文件</value>
+  </data>
+  <data name="CompatibilityLenovoAutoScrollUtilityDetected" xml:space="preserve">
+    <value>{0} 检测到系统上正在运行联想自动滚动实用程序。此实用程序已知会导致 {0} 出现问题。建议您禁用或卸载它。</value>
+  </data>
+  <data name="CompatibilityProblemDetected" xml:space="preserve">
+    <value>检测到兼容性问题</value>
+  </data>
+  <data name="Compression" xml:space="preserve">
+    <value>压缩</value>
+  </data>
+  <data name="Config" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="ConfigPropertyGridButtonIconClickFailed" xml:space="preserve">
+    <value>IconButton_Click 失败！</value>
+  </data>
+  <data name="ConfigPropertyGridHideItemsFailed" xml:space="preserve">
+    <value>HideItems 失败！</value>
+  </data>
+  <data name="ConfigPropertyGridMenuClickFailed" xml:space="preserve">
+    <value>IconMenu_Click 失败！</value>
+  </data>
+  <data name="ConfigPropertyGridObjectFailed" xml:space="preserve">
+    <value>对象失败！</value>
+  </data>
+  <data name="ConfigPropertyGridSetHostStatusFailed" xml:space="preserve">
+    <value>SetHostStatus 失败！</value>
+  </data>
+  <data name="ConfigPropertyGridValueFailed" xml:space="preserve">
+    <value>值失败！</value>
+  </data>
+  <data name="ConfigUiLoadFailed" xml:space="preserve">
+    <value>加载 UI 失败！</value>
+  </data>
+  <data name="ConfigurationCreateNew" xml:space="preserve">
+    <value>创建新配置</value>
+  </data>
+  <data name="ConfigurationCustomPath" xml:space="preserve">
+    <value>自定义连接文件路径</value>
+  </data>
+  <data name="ConfigurationImportFile" xml:space="preserve">
+    <value>导入连接文件</value>
+  </data>
+  <data name="ConfirmCloseConnectionOthersInstruction" xml:space="preserve">
+    <value>确定要关闭除 "{0}" 之外的所有连接吗？</value>
+  </data>
+  <data name="ConfirmCloseConnectionPanelMainInstruction" xml:space="preserve">
+    <value>是否确认关闭面板 "{0}"？它包含的任何连接也将关闭。</value>
+  </data>
+  <data name="ConfirmDeleteCredentialRecord" xml:space="preserve">
+    <value>确定要删除凭据记录 {0} 吗？</value>
+  </data>
+  <data name="ConfirmDeleteExternalTool" xml:space="preserve">
+    <value>确定要删除外部工具 "{0}" 吗？</value>
+  </data>
+  <data name="ConfirmDeleteExternalToolMultiple" xml:space="preserve">
+    <value>确定要删除选中的 {0} 个外部工具吗？</value>
+  </data>
+  <data name="ConfirmDeleteNodeConnection" xml:space="preserve">
+    <value>确定要删除连接 "{0}" 吗？</value>
+  </data>
+  <data name="ConfirmDeleteNodeFolder" xml:space="preserve">
+    <value>确定要删除空文件夹 "{0}" 吗？</value>
+  </data>
+  <data name="ConfirmDeleteNodeFolderNotEmpty" xml:space="preserve">
+    <value>确定要删除文件夹 "{0}" 吗？它包含的任何文件夹或连接也将被删除。</value>
+  </data>
+  <data name="ConfirmDisconnectConnection" xml:space="preserve">
+    <value>确定要断开 "{0}" 吗？</value>
+  </data>
+  <data name="ConfirmExitMainInstruction" xml:space="preserve">
+    <value>是否在退出程序前保存当前连接文件？</value>
+  </data>
+  <data name="ConfirmResetLayout" xml:space="preserve">
+    <value>确定要重置面板为默认布局吗？</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="ConnectInFullscreen" xml:space="preserve">
+    <value>全屏连接</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>正在连接</value>
+  </data>
+  <data name="ConnectInViewOnlyMode" xml:space="preserve">
+    <value>以仅查看模式连接</value>
+  </data>
+  <data name="Connection" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="ConnectionEventConnected" xml:space="preserve">
+    <value>已连接</value>
+  </data>
+  <data name="ConnectionEventConnectedDetail" xml:space="preserve">
+    <value>已连接到 {0}</value>
+  </data>
+  <data name="ConnectionEventErrorOccured" xml:space="preserve">
+    <value>发生错误</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>连接失败</value>
+  </data>
+  <data name="ConnectionFileNotFound" xml:space="preserve">
+    <value>连接文件未找到</value>
+  </data>
+  <data name="ConnectionFrameColor" xml:space="preserve">
+    <value>连接边框颜色</value>
+  </data>
+  <data name="ConnectionOpenFailed" xml:space="preserve">
+    <value>打开连接失败！</value>
+  </data>
+  <data name="ConnectionOpenFailedNoHostname" xml:space="preserve">
+    <value>无法打开连接：未指定主机名！</value>
+  </data>
+  <data name="ConnectionPanels" xml:space="preserve">
+    <value>连接面板</value>
+  </data>
+  <data name="Connections" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="ConnectionsBackupFrequencyDaily" xml:space="preserve">
+    <value>每天</value>
+  </data>
+  <data name="ConnectionsBackupFrequencyNever" xml:space="preserve">
+    <value>从不</value>
+  </data>
+  <data name="ConnectionsBackupFrequencyOnEdit" xml:space="preserve">
+    <value>编辑时</value>
+  </data>
+  <data name="ConnectionsBackupFrequencyOnExit" xml:space="preserve">
+    <value>退出时</value>
+  </data>
+  <data name="ConnectionsBackupFrequencyWeekly" xml:space="preserve">
+    <value>每周</value>
+  </data>
+  <data name="ConnectionSetDefaultPortFailed" xml:space="preserve">
+    <value>为协议设置默认端口失败！</value>
+  </data>
+  <data name="ConnectionsFileBackupFailed" xml:space="preserve">
+    <value>创建连接文件备份失败！</value>
+  </data>
+  <data name="ConnectionsFileCouldNotBeLoaded" xml:space="preserve">
+    <value>连接文件无法加载！</value>
+  </data>
+  <data name="ConnectionsFileCouldNotBeLoadedNew" xml:space="preserve">
+    <value>无法加载连接文件！将创建新的连接文件。</value>
+  </data>
+  <data name="ConnectionsFileCouldNotSaveAs" xml:space="preserve">
+    <value>连接文件无法另存为！</value>
+  </data>
+  <data name="ConnectionSuccessful" xml:space="preserve">
+    <value>连接成功</value>
+  </data>
+  <data name="ConnectNoCredentials" xml:space="preserve">
+    <value>连接时将不发送凭据。</value>
+  </data>
+  <data name="ConnectToConsoleSession" xml:space="preserve">
+    <value>连接到控制台会话</value>
+  </data>
+  <data name="ConnectWithOptions" xml:space="preserve">
+    <value>连接选项</value>
+  </data>
+  <data name="ConnenctionClosedByUser" xml:space="preserve">
+    <value>用户关闭了连接。</value>
+  </data>
+  <data name="ConnenctionCloseEvent" xml:space="preserve">
+    <value>关闭连接中...</value>
+  </data>
+  <data name="ConnenctionCloseEventFailed" xml:space="preserve">
+    <value>关闭连接失败！</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="CopyAll" xml:space="preserve">
+    <value>全部复制</value>
+  </data>
+  <data name="CopyHostname" xml:space="preserve">
+    <value>复制主机名</value>
+  </data>
+  <data name="CouldNotCreateNewConnectionsFile" xml:space="preserve">
+    <value>无法创建新的连接文件。</value>
+  </data>
+  <data name="CouldNotFindExternalTool" xml:space="preserve">
+    <value>找不到外部工具！</value>
+  </data>
+  <data name="CouldNotFindToolStripInFilteredPropertyGrid" xml:space="preserve">
+    <value>在过滤后的属性网格中找不到工具条。</value>
+  </data>
+  <data name="CreateEmptyPanelOnStartUp" xml:space="preserve">
+    <value>启动时创建空面板</value>
+  </data>
+  <data name="Credentials" xml:space="preserve">
+    <value>凭据</value>
+  </data>
+  <data name="CredentialUnavailable" xml:space="preserve">
+    <value>凭据不可用</value>
+  </data>
+  <data name="Credits" xml:space="preserve">
+    <value>致谢</value>
+  </data>
+  <data name="CtrlAltDel" xml:space="preserve">
+    <value>Ctrl+Alt+Del</value>
+  </data>
+  <data name="CtrlEsc" xml:space="preserve">
+    <value>Ctrl+Esc</value>
+  </data>
+  <data name="Daily" xml:space="preserve">
+    <value>每天</value>
+  </data>
+  <data name="Database" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="DatabaseNotAvailable" xml:space="preserve">
+    <value>数据库不可用</value>
+  </data>
+  <data name="Debug" xml:space="preserve">
+    <value>调试</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="DeleteAll" xml:space="preserve">
+    <value>全部删除</value>
+  </data>
+  <data name="DeleteExternalTool" xml:space="preserve">
+    <value>删除外部工具</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="Detect" xml:space="preserve">
+    <value>检测</value>
+  </data>
+  <data name="DisableCursorBlinking" xml:space="preserve">
+    <value>禁用光标闪烁</value>
+  </data>
+  <data name="DisableCursorShadow" xml:space="preserve">
+    <value>禁用光标阴影</value>
+  </data>
+  <data name="DisableFullWindowDrag" xml:space="preserve">
+    <value>禁用拖动时显示窗口内容</value>
+  </data>
+  <data name="DisableMenuAnimations" xml:space="preserve">
+    <value>禁用菜单动画</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>放弃</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>断开</value>
+  </data>
+  <data name="DisconnectOthers" xml:space="preserve">
+    <value>断开其他连接</value>
+  </data>
+  <data name="DisconnectOthersRight" xml:space="preserve">
+    <value>断开右侧标签页</value>
+  </data>
+  <data name="DiskDrives" xml:space="preserve">
+    <value>磁盘驱动器</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="DisplayName" xml:space="preserve">
+    <value>显示名称</value>
+  </data>
+  <data name="DisplayThemes" xml:space="preserve">
+    <value>显示主题</value>
+  </data>
+  <data name="DisplayWallpaper" xml:space="preserve">
+    <value>显示壁纸</value>
+  </data>
+  <data name="Domain" xml:space="preserve">
+    <value>域</value>
+  </data>
+  <data name="DoNotPlay" xml:space="preserve">
+    <value>不播放</value>
+  </data>
+  <data name="DoNotTrimUsername" xml:space="preserve">
+    <value>不要修剪用户名</value>
+  </data>
+  <data name="DoNotWarnMeWhenClosingConnections" xml:space="preserve">
+    <value>关闭连接时不要警告我</value>
+  </data>
+  <data name="DontConnectToConsoleSession" xml:space="preserve">
+    <value>不要连接到控制台会话</value>
+  </data>
+  <data name="DontConnectWhenAuthFails" xml:space="preserve">
+    <value>身份验证失败时不连接</value>
+  </data>
+  <data name="DoubleClickTabClosesIt" xml:space="preserve">
+    <value>双击标签关闭它</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="DownloadAndInstall" xml:space="preserve">
+    <value>下载并安装</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="DuplicateTab" xml:space="preserve">
+    <value>复制标签</value>
+  </data>
+  <data name="Dynamic" xml:space="preserve">
+    <value>动态</value>
+  </data>
+  <data name="EAPAmazonWebServices" xml:space="preserve">
+    <value>Amazon Web Services</value>
+  </data>
+  <data name="EAPNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="EC2InstanceId" xml:space="preserve">
+    <value>EC2 实例 ID</value>
+  </data>
+  <data name="EC2Region" xml:space="preserve">
+    <value>EC2 区域</value>
+  </data>
+  <data name="ECPClickstudiosPasswordstate" xml:space="preserve">
+    <value>Clickstudios Passwordstate</value>
+  </data>
+  <data name="ECPDelineaSecretServer" xml:space="preserve">
+    <value>Delinea Secret Server</value>
+  </data>
+  <data name="ECPNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="ECPOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="ECPOnePasswordCommandLine" xml:space="preserve">
+    <value>1Password 命令行工具 (op)</value>
+  </data>
+  <data name="ECPOnePasswordReadFailed" xml:space="preserve">
+    <value>1Password 读取失败！请确保 1Password 正在运行并已解锁。</value>
+  </data>
+  <data name="EmptyPasswordContinue" xml:space="preserve">
+    <value>密码为空。是否继续？</value>
+  </data>
+  <data name="EmptyUsernamePasswordDomainFields" xml:space="preserve">
+    <value>用户名、密码和域字段为空。</value>
+  </data>
+  <data name="EnableDesktopComposition" xml:space="preserve">
+    <value>启用桌面合成</value>
+  </data>
+  <data name="Encoding" xml:space="preserve">
+    <value>编码</value>
+  </data>
+  <data name="EncryptCompleteConnectionFile" xml:space="preserve">
+    <value>加密整个连接文件</value>
+  </data>
+  <data name="EncryptionBlockCipherMode" xml:space="preserve">
+    <value>加密块密码模式</value>
+  </data>
+  <data name="EncryptionEngine" xml:space="preserve">
+    <value>加密引擎</value>
+  </data>
+  <data name="EncryptionKeyDerivationIterations" xml:space="preserve">
+    <value>加密密钥派生迭代次数</value>
+  </data>
+  <data name="EncryptionTest" xml:space="preserve">
+    <value>加密测试</value>
+  </data>
+  <data name="EncryptionTestResultMessage" xml:space="preserve">
+    <value>加密测试结果：{0}</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>环境</value>
+  </data>
+  <data name="EnvironmentTags" xml:space="preserve">
+    <value>环境标签</value>
+  </data>
+  <data name="ErrorAddExternalToolsToToolBarFailed" xml:space="preserve">
+    <value>将外部工具添加到工具栏失败！</value>
+  </data>
+  <data name="ErrorAddFolderFailed" xml:space="preserve">
+    <value>添加文件夹失败！</value>
+  </data>
+  <data name="ErrorArchitectureMismatch" xml:space="preserve">
+    <value>架构不匹配！</value>
+  </data>
+  <data name="ErrorBadDatabaseVersion" xml:space="preserve">
+    <value>数据库版本错误！</value>
+  </data>
+  <data name="ErrorConnectionListSaveFailed" xml:space="preserve">
+    <value>连接列表保存失败！</value>
+  </data>
+  <data name="ErrorCouldNotLaunchPutty" xml:space="preserve">
+    <value>无法启动 PuTTY！</value>
+  </data>
+  <data name="ErrorDecryptionFailed" xml:space="preserve">
+    <value>解密失败！</value>
+  </data>
+  <data name="ErrorEncryptionFailed" xml:space="preserve">
+    <value>加密失败！</value>
+  </data>
+  <data name="ErrorFipsPolicyIncompatible" xml:space="preserve">
+    <value>FIPS 策略与此加密不兼容！</value>
+  </data>
+  <data name="ErrorMissingDependency" xml:space="preserve">
+    <value>缺少依赖项！</value>
+  </data>
+  <data name="ErrorPlatformNotSupported" xml:space="preserve">
+    <value>此平台不受支持！</value>
+  </data>
+  <data name="Errors" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="ErrorStartupConnectionFileLoad" xml:space="preserve">
+    <value>无法加载启动连接文件。{0}{0}{2}{0}{3}{0}{0}为防止数据丢失，{1} 将立即退出。</value>
+  </data>
+  <data name="ErrorVerifyDatabaseVersionFailed" xml:space="preserve">
+    <value>验证数据库版本失败！</value>
+  </data>
+  <data name="ExceptionForcesmRemoteNGToClose" xml:space="preserve">
+    <value>异常导致 mRemoteNG 必须关闭。</value>
+  </data>
+  <data name="ExceptionMessage" xml:space="preserve">
+    <value>异常消息</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="ExpandAllFolders" xml:space="preserve">
+    <value>展开所有文件夹</value>
+  </data>
+  <data name="Experimental" xml:space="preserve">
+    <value>实验性</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="ExportEverything" xml:space="preserve">
+    <value>导出全部</value>
+  </data>
+  <data name="ExportFile" xml:space="preserve">
+    <value>导出文件</value>
+  </data>
+  <data name="ExportItems" xml:space="preserve">
+    <value>导出项目</value>
+  </data>
+  <data name="ExportProperties" xml:space="preserve">
+    <value>导出属性</value>
+  </data>
+  <data name="ExportSelectedConnection" xml:space="preserve">
+    <value>导出当前选中的连接</value>
+  </data>
+  <data name="ExportSelectedFolder" xml:space="preserve">
+    <value>导出当前选中的文件夹</value>
+  </data>
+  <data name="ExternalAddressProvider" xml:space="preserve">
+    <value>外部地址提供程序</value>
+  </data>
+  <data name="ExternalCredentialProvider" xml:space="preserve">
+    <value>外部凭据提供程序</value>
+  </data>
+  <data name="ExternalTool" xml:space="preserve">
+    <value>外部工具</value>
+  </data>
+  <data name="ExternalToolAfter" xml:space="preserve">
+    <value>断开后启动</value>
+  </data>
+  <data name="ExternalToolBefore" xml:space="preserve">
+    <value>连接前启动</value>
+  </data>
+  <data name="ExternalToolDefaultName" xml:space="preserve">
+    <value>新建外部工具</value>
+  </data>
+  <data name="ExternalToolProperties" xml:space="preserve">
+    <value>外部工具属性</value>
+  </data>
+  <data name="ExternalToolsToolbar" xml:space="preserve">
+    <value>外部工具工具栏</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>收藏</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>收藏夹</value>
+  </data>
+  <data name="FileFormat" xml:space="preserve">
+    <value>文件格式</value>
+  </data>
+  <data name="FileMenu" xml:space="preserve">
+    <value>文件菜单</value>
+  </data>
+  <data name="FileMenuWillBeHiddenNow" xml:space="preserve">
+    <value>从现在开始文件菜单将被隐藏。要再次访问它，请按 Ctrl+F。</value>
+  </data>
+  <data name="Filename" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FilterAll" xml:space="preserve">
+    <value>所有文件 (*.*)</value>
+  </data>
+  <data name="FilterAllImportable" xml:space="preserve">
+    <value>所有可导入文件</value>
+  </data>
+  <data name="FilterApplication" xml:space="preserve">
+    <value>应用程序文件 (*.exe)</value>
+  </data>
+  <data name="FiltermRemoteCSV" xml:space="preserve">
+    <value>mRemoteNG CSV (*.csv)</value>
+  </data>
+  <data name="FiltermRemoteRemoteDesktopManagerCSV" xml:space="preserve">
+    <value>Remote Desktop Manager CSV (*.csv)</value>
+  </data>
+  <data name="FiltermRemoteXML" xml:space="preserve">
+    <value>mRemoteNG XML (*.xml)</value>
+  </data>
+  <data name="FilterPuttyConnectionManager" xml:space="preserve">
+    <value>PuTTY 连接管理器</value>
+  </data>
+  <data name="FilterRdgFiles" xml:space="preserve">
+    <value>RDG 文件 (*.rdg)</value>
+  </data>
+  <data name="FilterRDP" xml:space="preserve">
+    <value>RDP 文件 (*.rdp)</value>
+  </data>
+  <data name="FilterSearchMatchesInConnectionTree" xml:space="preserve">
+    <value>过滤搜索连接树中的匹配项</value>
+  </data>
+  <data name="FilterSecureCRT" xml:space="preserve">
+    <value>SecureCRT (*.xml)</value>
+  </data>
+  <data name="FirstIp" xml:space="preserve">
+    <value>起始 IP</value>
+  </data>
+  <data name="FirstPort" xml:space="preserve">
+    <value>起始端口</value>
+  </data>
+  <data name="FitToPanel" xml:space="preserve">
+    <value>适应面板</value>
+  </data>
+  <data name="FontSmoothing" xml:space="preserve">
+    <value>字体平滑</value>
+  </data>
+  <data name="FormatInherit" xml:space="preserve">
+    <value>继承</value>
+  </data>
+  <data name="FormatInheritDescription" xml:space="preserve">
+    <value>使用从父连接继承的值</value>
+  </data>
+  <data name="FrameColorBlue" xml:space="preserve">
+    <value>蓝色</value>
+  </data>
+  <data name="FrameColorGreen" xml:space="preserve">
+    <value>绿色</value>
+  </data>
+  <data name="FrameColorNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="FrameColorPurple" xml:space="preserve">
+    <value>紫色</value>
+  </data>
+  <data name="FrameColorRed" xml:space="preserve">
+    <value>红色</value>
+  </data>
+  <data name="FrameColorYellow" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>空闲</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>全屏</value>
+  </data>
+  <data name="Gateway" xml:space="preserve">
+    <value>网关</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="GetConnectionInfoFromXmlFailed" xml:space="preserve">
+    <value>从 XML 获取连接信息失败！</value>
+  </data>
+  <data name="GroupboxAutomaticReconnect" xml:space="preserve">
+    <value>自动重新连接设置</value>
+  </data>
+  <data name="High" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="Hostname" xml:space="preserve">
+    <value>主机名</value>
+  </data>
+  <data name="HostnameIp" xml:space="preserve">
+    <value>主机名/IP</value>
+  </data>
+  <data name="Http" xml:space="preserve">
+    <value>HTTP</value>
+  </data>
+  <data name="HttpCEF" xml:space="preserve">
+    <value>HTTP (CEF)</value>
+  </data>
+  <data name="HttpConnectFailed" xml:space="preserve">
+    <value>HTTP 连接失败！</value>
+  </data>
+  <data name="HttpConnectionFailed" xml:space="preserve">
+    <value>HTTP 连接失败！</value>
+  </data>
+  <data name="HttpDocumentTileChangeFailed" xml:space="preserve">
+    <value>HTTP DocumentTileChange 失败！</value>
+  </data>
+  <data name="HttpFailedUrlBuild" xml:space="preserve">
+    <value>HTTP URL 构建失败！</value>
+  </data>
+  <data name="HttpInternetExplorer" xml:space="preserve">
+    <value>Internet Explorer</value>
+  </data>
+  <data name="Https" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="HttpSetPropsFailed" xml:space="preserve">
+    <value>HTTP SetProps 失败！</value>
+  </data>
+  <data name="Icon" xml:space="preserve">
+    <value>图标</value>
+  </data>
+  <data name="IdentifyQuickConnectTabs" xml:space="preserve">
+    <value>标识快速连接标签</value>
+  </data>
+  <data name="ImportAD" xml:space="preserve">
+    <value>从 Active Directory 导入</value>
+  </data>
+  <data name="ImportFileFailedContent" xml:space="preserve">
+    <value>无法从所选文件导入！这可能是因为文件格式不受支持或文件已损坏。</value>
+  </data>
+  <data name="ImportFromFile" xml:space="preserve">
+    <value>从文件导入</value>
+  </data>
+  <data name="ImportPortScan" xml:space="preserve">
+    <value>从端口扫描导入</value>
+  </data>
+  <data name="ImportSubOUs" xml:space="preserve">
+    <value>导入子组织单位</value>
+  </data>
+  <data name="Informations" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Inheritance" xml:space="preserve">
+    <value>继承</value>
+  </data>
+  <data name="IntAppDisposeFailed" xml:space="preserve">
+    <value>释放 Int App 进程失败！</value>
+  </data>
+  <data name="IntAppFocusFailed" xml:space="preserve">
+    <value>Int App 获取焦点失败！</value>
+  </data>
+  <data name="IntAppHandle" xml:space="preserve">
+    <value>Int App 句柄：{0}</value>
+  </data>
+  <data name="IntAppKillFailed" xml:space="preserve">
+    <value>终止 Int App 进程失败！</value>
+  </data>
+  <data name="IntAppResizeFailed" xml:space="preserve">
+    <value>调整 Int App 大小失败！</value>
+  </data>
+  <data name="IntAppStuff" xml:space="preserve">
+    <value>Int App Stuff：{0}</value>
+  </data>
+  <data name="IntAppTitle" xml:space="preserve">
+    <value>Int App 标题：{0}</value>
+  </data>
+  <data name="JumpToSession" xml:space="preserve">
+    <value>跳转到会话 {0}</value>
+  </data>
+  <data name="LanguageDefault" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="LanguageRestartRequired" xml:space="preserve">
+    <value>需要重新启动应用程序才能使语言更改生效。</value>
+  </data>
+  <data name="LanguageString" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LastIp" xml:space="preserve">
+    <value>结束 IP</value>
+  </data>
+  <data name="LastPort" xml:space="preserve">
+    <value>结束端口</value>
+  </data>
+  <data name="LaunchExternalTool" xml:space="preserve">
+    <value>启动外部工具</value>
+  </data>
+  <data name="lblACL" xml:space="preserve">
+    <value>ACL</value>
+  </data>
+  <data name="lblBackupEnable" xml:space="preserve">
+    <value>启用备份</value>
+  </data>
+  <data name="lblBackupNameFormat" xml:space="preserve">
+    <value>备份名称格式：</value>
+  </data>
+  <data name="lblBackupType" xml:space="preserve">
+    <value>备份类型：</value>
+  </data>
+  <data name="lblConnectionsBackupFrequency" xml:space="preserve">
+    <value>备份频率：</value>
+  </data>
+  <data name="lblConnectionsBackupMaxCount" xml:space="preserve">
+    <value>最大备份数：</value>
+  </data>
+  <data name="lblConnectionsBackupPath" xml:space="preserve">
+    <value>备份路径：</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="LoadBalanceInfo" xml:space="preserve">
+    <value>负载平衡信息</value>
+  </data>
+  <data name="LoadBalanceInfoUseUtf8" xml:space="preserve">
+    <value>负载平衡信息使用 UTF-8</value>
+  </data>
+  <data name="LoadFromSqlFailed" xml:space="preserve">
+    <value>从 SQL 加载失败！</value>
+  </data>
+  <data name="LoadFromSqlFailedContent" xml:space="preserve">
+    <value>无法从 SQL 服务器加载连接文件！{0}{0}{1}</value>
+  </data>
+  <data name="LoadFromXmlFailed" xml:space="preserve">
+    <value>XML 加载失败！</value>
+  </data>
+  <data name="LocalFile" xml:space="preserve">
+    <value>本地文件</value>
+  </data>
+  <data name="LocalFileDoesNotExist" xml:space="preserve">
+    <value>本地连接文件不存在。</value>
+  </data>
+  <data name="LockToolbars" xml:space="preserve">
+    <value>锁定工具栏</value>
+  </data>
+  <data name="LogFilePath" xml:space="preserve">
+    <value>日志文件路径</value>
+  </data>
+  <data name="Logging" xml:space="preserve">
+    <value>日志记录</value>
+  </data>
+  <data name="LoginFailedForUser" xml:space="preserve">
+    <value>用户 {0} 的登录验证失败</value>
+  </data>
+  <data name="LogTheseMessageTypes" xml:space="preserve">
+    <value>记录这些消息类型</value>
+  </data>
+  <data name="LogToAppDir" xml:space="preserve">
+    <value>记录到应用程序目录</value>
+  </data>
+  <data name="MacAddress" xml:space="preserve">
+    <value>MAC 地址</value>
+  </data>
+  <data name="MasterKeyProviderDpapi" xml:space="preserve">
+    <value>DPAPI</value>
+  </data>
+  <data name="MasterKeyProviderPassword" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Medium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="MenuItem_About" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="MenuItem_Chat" xml:space="preserve">
+    <value>聊天(&amp;C)</value>
+  </data>
+  <data name="MenuItem_CheckForUpdates" xml:space="preserve">
+    <value>检查更新(&amp;C)...</value>
+  </data>
+  <data name="MenuItem_Community" xml:space="preserve">
+    <value>社区(&amp;C)</value>
+  </data>
+  <data name="MenuItem_Donate" xml:space="preserve">
+    <value>捐赠(&amp;D)</value>
+  </data>
+  <data name="MenuItem_HelpContents" xml:space="preserve">
+    <value>帮助内容(&amp;H)</value>
+  </data>
+  <data name="MenuItem_ReportIssue" xml:space="preserve">
+    <value>报告问题(&amp;R)</value>
+  </data>
+  <data name="MenuItem_SupportForum" xml:space="preserve">
+    <value>支持论坛(&amp;S)</value>
+  </data>
+  <data name="MenuItem_Website" xml:space="preserve">
+    <value>网站(&amp;W)</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>消息</value>
+  </data>
+  <data name="MinimizeToSysTray" xml:space="preserve">
+    <value>最小化到系统托盘</value>
+  </data>
+  <data name="MinutesToIdleTimeout" xml:space="preserve">
+    <value>空闲超时（分钟）</value>
+  </data>
+  <data name="Miscellaneous" xml:space="preserve">
+    <value>杂项</value>
+  </data>
+  <data name="Monthly" xml:space="preserve">
+    <value>每月</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="MremoteNgCsv" xml:space="preserve">
+    <value>mRemoteNG CSV</value>
+  </data>
+  <data name="mRemoteNGUnhandledException" xml:space="preserve">
+    <value>mRemoteNG 未处理异常</value>
+  </data>
+  <data name="MremoteNgXml" xml:space="preserve">
+    <value>mRemoteNG XML</value>
+  </data>
+  <data name="MsgDownloadLatestRuntime" xml:space="preserve">
+    <value>下载最新运行时</value>
+  </data>
+  <data name="MsgExit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="MsgMissingRuntime" xml:space="preserve">
+    <value>缺少运行时</value>
+  </data>
+  <data name="MsgRuntimeIsRequired" xml:space="preserve">
+    <value>需要运行时库</value>
+  </data>
+  <data name="MultiSsh" xml:space="preserve">
+    <value>多 SSH</value>
+  </data>
+  <data name="MultiSshToolbar" xml:space="preserve">
+    <value>多 SSH 工具栏</value>
+  </data>
+  <data name="MultiSshToolTip" xml:space="preserve">
+    <value>在多个连接上运行 SSH 命令</value>
+  </data>
+  <data name="MustBeBetween0And255" xml:space="preserve">
+    <value>值必须介于 0 和 255 之间。</value>
+  </data>
+  <data name="MyCurrentWindowsCreds" xml:space="preserve">
+    <value>我的当前 Windows 凭据</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>从不</value>
+  </data>
+  <data name="NewConnection" xml:space="preserve">
+    <value>新建连接</value>
+  </data>
+  <data name="NewConnectionFile" xml:space="preserve">
+    <value>新建连接文件</value>
+  </data>
+  <data name="NewExternalTool" xml:space="preserve">
+    <value>新建外部工具</value>
+  </data>
+  <data name="NewFolder" xml:space="preserve">
+    <value>新建文件夹</value>
+  </data>
+  <data name="NewPanel" xml:space="preserve">
+    <value>新建面板</value>
+  </data>
+  <data name="NewTitle" xml:space="preserve">
+    <value>新标题</value>
+  </data>
+  <data name="NextSession" xml:space="preserve">
+    <value>下一个会话</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="NoCompression" xml:space="preserve">
+    <value>不压缩</value>
+  </data>
+  <data name="NodeAlreadyInFolder" xml:space="preserve">
+    <value>节点已在文件夹中。</value>
+  </data>
+  <data name="NodeCannotDragOnSelf" xml:space="preserve">
+    <value>无法将节点拖放到自身。</value>
+  </data>
+  <data name="NodeCannotDragParentOnChild" xml:space="preserve">
+    <value>无法将父节点拖放到子节点上。</value>
+  </data>
+  <data name="NodeNotDraggable" xml:space="preserve">
+    <value>此节点不可拖动。</value>
+  </data>
+  <data name="NoExtAppDefined" xml:space="preserve">
+    <value>未定义外部应用程序</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="NoSmartSize" xml:space="preserve">
+    <value>不缩放</value>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="NoUpdateAvailable" xml:space="preserve">
+    <value>没有可用更新。</value>
+  </data>
+  <data name="OldConffile" xml:space="preserve">
+    <value>旧的连接文件格式。无法加载。</value>
+  </data>
+  <data name="OpenADifferentFile" xml:space="preserve">
+    <value>打开不同的文件</value>
+  </data>
+  <data name="OpenConnectionFile" xml:space="preserve">
+    <value>打开连接文件</value>
+  </data>
+  <data name="OpenFile" xml:space="preserve">
+    <value>打开文件</value>
+  </data>
+  <data name="OpeningCommand" xml:space="preserve">
+    <value>打开命令</value>
+  </data>
+  <data name="OpenNewTabRight" xml:space="preserve">
+    <value>在右侧打开新标签</value>
+  </data>
+  <data name="OpenPorts" xml:space="preserve">
+    <value>已打开的端口</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="OptionsCompanyPolicyMessage" xml:space="preserve">
+    <value>您的组织已强制实施无法更改的特定设置。</value>
+  </data>
+  <data name="OptionsPageTitle" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="OptionsProxyTesting" xml:space="preserve">
+    <value>代理测试</value>
+  </data>
+  <data name="OptionsThemeChangeWarning" xml:space="preserve">
+    <value>当存在应用的扩展主题时无法更改主题。要更改，请先单击"重置为默认值"按钮。</value>
+  </data>
+  <data name="OptionsThemeDeleteConfirmation" xml:space="preserve">
+    <value>确定要删除此主题吗？</value>
+  </data>
+  <data name="OptionsThemeNewThemeCaption" xml:space="preserve">
+    <value>新主题</value>
+  </data>
+  <data name="OptionsThemeNewThemeError" xml:space="preserve">
+    <value>无法创建新主题。</value>
+  </data>
+  <data name="OptionsThemeNewThemeText" xml:space="preserve">
+    <value>输入新主题的名称：</value>
+  </data>
+  <data name="OutOfRange" xml:space="preserve">
+    <value>值超出范围。</value>
+  </data>
+  <data name="PageСontrolInOptionsMenu" xml:space="preserve">
+    <value>Page control in Options menu</value>
+  </data>
+  <data name="Panel" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="PanelHandle" xml:space="preserve">
+    <value>面板句柄</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>面板名称</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="PasswordConstainsSpecialCharactersConstraintHint" xml:space="preserve">
+    <value>密码必须包含特殊字符（如 !@#$%^&amp;*）</value>
+  </data>
+  <data name="PasswordContainsLowerCaseConstraintHint" xml:space="preserve">
+    <value>密码必须包含小写字母</value>
+  </data>
+  <data name="PasswordContainsNumbersConstraint" xml:space="preserve">
+    <value>密码必须包含数字</value>
+  </data>
+  <data name="PasswordContainsUpperCaseConstraintHint" xml:space="preserve">
+    <value>密码必须包含大写字母</value>
+  </data>
+  <data name="PasswordLengthConstraintHint" xml:space="preserve">
+    <value>密码长度必须在 {0} 到 {1} 之间</value>
+  </data>
+  <data name="PasswordProtect" xml:space="preserve">
+    <value>密码保护</value>
+  </data>
+  <data name="PasswordStatusMustMatch" xml:space="preserve">
+    <value>密码必须匹配！</value>
+  </data>
+  <data name="PasswordStatusTooShort" xml:space="preserve">
+    <value>密码太短！</value>
+  </data>
+  <data name="PlaceSearchBarAboveConnectionTree" xml:space="preserve">
+    <value>将搜索栏置于连接树上方</value>
+  </data>
+  <data name="PleaseFillAllFields" xml:space="preserve">
+    <value>请填写所有字段。</value>
+  </data>
+  <data name="Popups" xml:space="preserve">
+    <value>弹出</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="PortableEdition" xml:space="preserve">
+    <value>便携版</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="PortScan" xml:space="preserve">
+    <value>端口扫描</value>
+  </data>
+  <data name="PortScanComplete" xml:space="preserve">
+    <value>端口扫描完成！</value>
+  </data>
+  <data name="PortScanCouldNotLoadPanel" xml:space="preserve">
+    <value>端口扫描无法加载面板！</value>
+  </data>
+  <data name="PowerShell" xml:space="preserve">
+    <value>PowerShell</value>
+  </data>
+  <data name="PreviousSession" xml:space="preserve">
+    <value>上一个会话</value>
+  </data>
+  <data name="Printers" xml:space="preserve">
+    <value>打印机</value>
+  </data>
+  <data name="Properties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="PropertyDescriptionAll" xml:space="preserve">
+    <value>所有属性</value>
+  </data>
+  <data name="PropertyDescriptionAuthenticationLevel" xml:space="preserve">
+    <value>选择服务器身份验证级别。</value>
+  </data>
+  <data name="PropertyDescriptionAuthenticationMode" xml:space="preserve">
+    <value>如果希望在服务器上进行身份验证，请选择身份验证模式。</value>
+  </data>
+  <data name="PropertyDescriptionAutomaticResize" xml:space="preserve">
+    <value>选中后，远程桌面将自动适应终端窗口的大小。</value>
+  </data>
+  <data name="PropertyDescriptionCacheBitmaps" xml:space="preserve">
+    <value>选择是否使用位图缓存。</value>
+  </data>
+  <data name="PropertyDescriptionColor" xml:space="preserve">
+    <value>选择此连接的标签颜色。</value>
+  </data>
+  <data name="PropertyDescriptionColors" xml:space="preserve">
+    <value>选择颜色深度。</value>
+  </data>
+  <data name="PropertyDescriptionCompression" xml:space="preserve">
+    <value>选择是否使用压缩。</value>
+  </data>
+  <data name="PropertyDescriptionConnectionFrameColor" xml:space="preserve">
+    <value>当连接处于活动状态时，连接标签的边框颜色。</value>
+  </data>
+  <data name="PropertyDescriptionDescription" xml:space="preserve">
+    <value>输入此连接的描述。描述将显示在连接树中的连接名称旁边。</value>
+  </data>
+  <data name="PropertyDescriptionDisableCursorBlinking" xml:space="preserve">
+    <value>选中后，将禁用远程会话中的光标闪烁。</value>
+  </data>
+  <data name="PropertyDescriptionDisableCursorShadow" xml:space="preserve">
+    <value>选中后，将禁用远程会话中的光标阴影。</value>
+  </data>
+  <data name="PropertyDescriptionDisableFullWindowDrag" xml:space="preserve">
+    <value>选中后，将禁用拖动时显示窗口内容。</value>
+  </data>
+  <data name="PropertyDescriptionDisableMenuAnimations" xml:space="preserve">
+    <value>选中后，将禁用菜单动画。</value>
+  </data>
+  <data name="PropertyDescriptionDisplayThemes" xml:space="preserve">
+    <value>选中后，将使用主题。</value>
+  </data>
+  <data name="PropertyDescriptionDisplayWallpaper" xml:space="preserve">
+    <value>选中后，将显示壁纸。</value>
+  </data>
+  <data name="PropertyDescriptionDomain" xml:space="preserve">
+    <value>输入您的域。</value>
+  </data>
+  <data name="PropertyDescriptionEC2InstanceId" xml:space="preserve">
+    <value>使用此实例 ID 从 AWS EC2 实例获取公共 IP</value>
+  </data>
+  <data name="PropertyDescriptionEC2Region" xml:space="preserve">
+    <value>EC2 区域，例如 us-east-1</value>
+  </data>
+  <data name="PropertyDescriptionEnableDesktopComposition" xml:space="preserve">
+    <value>选中后，将启用桌面合成。</value>
+  </data>
+  <data name="PropertyDescriptionEnableFontSmoothing" xml:space="preserve">
+    <value>选中后，将启用字体平滑。</value>
+  </data>
+  <data name="PropertyDescriptionEncoding" xml:space="preserve">
+    <value>选择连接的编码。</value>
+  </data>
+  <data name="PropertyDescriptionEnvironmentTags" xml:space="preserve">
+    <value>对环境进行分类的标签（例如 #PROD</value>
+  </data>
+  <data name="PropertyDescriptionExternalAddressProvider" xml:space="preserve">
+    <value>外部地址提供程序。</value>
+  </data>
+  <data name="PropertyDescriptionExternalCredentialProvider" xml:space="preserve">
+    <value>选择外部凭据提供程序。</value>
+  </data>
+  <data name="PropertyDescriptionExternalTool" xml:space="preserve">
+    <value>选择在连接期间显示的附加程序。</value>
+  </data>
+  <data name="PropertyDescriptionExternalToolAfter" xml:space="preserve">
+    <value>选择断开远程主机连接后启动的外部工具。</value>
+  </data>
+  <data name="PropertyDescriptionExternalToolBefore" xml:space="preserve">
+    <value>选择连接到远程主机之前启动的外部工具。</value>
+  </data>
+  <data name="PropertyDescriptionFavorite" xml:space="preserve">
+    <value>将此连接标记为收藏。</value>
+  </data>
+  <data name="PropertyDescriptionHostnameIp" xml:space="preserve">
+    <value>输入远程主机的 IP 或主机名。</value>
+  </data>
+  <data name="PropertyDescriptionIcon" xml:space="preserve">
+    <value>选择此连接的图标。</value>
+  </data>
+  <data name="PropertyDescriptionLoadBalanceInfo" xml:space="preserve">
+    <value>指定负载平衡信息。</value>
+  </data>
+  <data name="PropertyDescriptionMACAddress" xml:space="preserve">
+    <value>远程系统的 MAC 地址。</value>
+  </data>
+  <data name="PropertyDescriptionName" xml:space="preserve">
+    <value>输入连接的名称。</value>
+  </data>
+  <data name="PropertyDescriptionOpeningCommand" xml:space="preserve">
+    <value>要在连接过程结束时执行的命令。</value>
+  </data>
+  <data name="PropertyDescriptionPanel" xml:space="preserve">
+    <value>选择此连接所在的面板。</value>
+  </data>
+  <data name="PropertyDescriptionPassword" xml:space="preserve">
+    <value>输入密码。</value>
+  </data>
+  <data name="PropertyDescriptionPasswordProtect" xml:space="preserve">
+    <value>连接文件的密码保护。</value>
+  </data>
+  <data name="PropertyDescriptionPort" xml:space="preserve">
+    <value>输入远程主机的端口。</value>
+  </data>
+  <data name="PropertyDescriptionProtocol" xml:space="preserve">
+    <value>选择要用于连接的协议。</value>
+  </data>
+  <data name="PropertyDescriptionPuttySession" xml:space="preserve">
+    <value>选择 PuTTY 会话。</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayDomain" xml:space="preserve">
+    <value>输入 RD 网关的域。</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayHostname" xml:space="preserve">
+    <value>输入 RD 网关的主机名。</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayUseConnectionCredentials" xml:space="preserve">
+    <value>指定是否使用相同的连接凭据连接到 RD 网关。</value>
+  </data>
+  <data name="PropertyDescriptionRDGatewayUsername" xml:space="preserve">
+    <value>输入 RD 网关的用户名。</value>
+  </data>
+  <data name="PropertyDescriptionRDPAlertIdleTimeout" xml:space="preserve">
+    <value>空闲超时前弹出警告。</value>
+  </data>
+  <data name="PropertyDescriptionRdpGatewayAccessToken" xml:space="preserve">
+    <value>OAuth2 访问令牌或刷新令牌，用于向 RD 网关进行身份验证。</value>
+  </data>
+  <data name="PropertyDescriptionRdpGatewayPassword" xml:space="preserve">
+    <value>输入 RD 网关密码。</value>
+  </data>
+  <data name="PropertyDescriptionRdpGatewayUsageMethod" xml:space="preserve">
+    <value>指定何时使用远程桌面网关（RD 网关）服务器。</value>
+  </data>
+  <data name="PropertyDescriptionRDPMinutesToIdleTimeout" xml:space="preserve">
+    <value>断开连接前空闲的分钟数。</value>
+  </data>
+  <data name="PropertyDescriptionRDPStartProgram" xml:space="preserve">
+    <value>连接时在远程服务器上启动的程序。</value>
+  </data>
+  <data name="PropertyDescriptionRDPStartProgramWorkDir" xml:space="preserve">
+    <value>指定备用 shell 的工作目录。</value>
+  </data>
+  <data name="PropertyDescriptionRdpVersion" xml:space="preserve">
+    <value>选择远程桌面协议 (RDP) 的版本号。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectAudioCapture" xml:space="preserve">
+    <value>选中后，本地麦克风将在远程会话中可用。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectClipboard" xml:space="preserve">
+    <value>选中后，本地剪贴板将在远程会话中可用。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectDiskDrivesCustom" xml:space="preserve">
+    <value>选择要重定向的驱动器。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectDrives" xml:space="preserve">
+    <value>选中后，本地驱动器将在远程会话中可用。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectKeys" xml:space="preserve">
+    <value>选中后，将发送关键组合（如 Alt+Tab）。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectPorts" xml:space="preserve">
+    <value>选中后，本地端口将在远程会话中可用。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectPrinters" xml:space="preserve">
+    <value>选中后，本地打印机将在远程会话中可用。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectSmartCards" xml:space="preserve">
+    <value>选中后，本地智能卡将在远程会话中可用。</value>
+  </data>
+  <data name="PropertyDescriptionRedirectSounds" xml:space="preserve">
+    <value>选中后，远程声音将被重定向。</value>
+  </data>
+  <data name="PropertyDescriptionRenderingEngine" xml:space="preserve">
+    <value>选择渲染引擎。</value>
+  </data>
+  <data name="PropertyDescriptionResolution" xml:space="preserve">
+    <value>选择远程桌面的分辨率。</value>
+  </data>
+  <data name="PropertyDescriptionSmartSizeMode" xml:space="preserve">
+    <value>选中后，远程桌面将自动适应终端窗口的大小。</value>
+  </data>
+  <data name="PropertyDescriptionSoundQuality" xml:space="preserve">
+    <value>选择远程声音的质量。</value>
+  </data>
+  <data name="PropertyDescriptionSshOptions" xml:space="preserve">
+    <value>SSH 选项配置。</value>
+  </data>
+  <data name="PropertyDescriptionSshTunnel" xml:space="preserve">
+    <value>SSH 隧道配置。</value>
+  </data>
+  <data name="PropertyDescriptionTabColor" xml:space="preserve">
+    <value>设置标签颜色。当从父连接继承标签颜色时，此设置将被忽略。</value>
+  </data>
+  <data name="PropertyDescriptionUseConsoleSession" xml:space="preserve">
+    <value>选中后，将连接到控制台会话。</value>
+  </data>
+  <data name="PropertyDescriptionUseCredSsp" xml:space="preserve">
+    <value>选中后，将使用 CredSSP。</value>
+  </data>
+  <data name="PropertyDescriptionUseEnhancedMode" xml:space="preserve">
+    <value>选择是否使用增强模式（需要 Windows 10 版本 1803 或更高版本）。</value>
+  </data>
+  <data name="PropertyDescriptionUser1" xml:space="preserve">
+    <value>输入的字段。</value>
+  </data>
+  <data name="PropertyDescriptionUseRCG" xml:space="preserve">
+    <value>选择是否使用 RCG。</value>
+  </data>
+  <data name="PropertyDescriptionUseRestrictedAdmin" xml:space="preserve">
+    <value>选中后，将使用受限管理模式。</value>
+  </data>
+  <data name="PropertyDescriptionUsername" xml:space="preserve">
+    <value>输入用户名。</value>
+  </data>
+  <data name="PropertyDescriptionUserViaAPI" xml:space="preserve">
+    <value>选择的用户。</value>
+  </data>
+  <data name="PropertyDescriptionUseVmId" xml:space="preserve">
+    <value>使用 VM 的 ID 连接到 VM。</value>
+  </data>
+  <data name="PropertyDescriptionVaultOpenbaoSecretEngine" xml:space="preserve">
+    <value>用于凭据的秘密引擎类型</value>
+  </data>
+  <data name="PropertyDescriptionViewOnly" xml:space="preserve">
+    <value>选中后，连接将以仅查看模式启动。</value>
+  </data>
+  <data name="PropertyDescriptionVmId" xml:space="preserve">
+    <value>输入 VM 的 ID。</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyAddress" xml:space="preserve">
+    <value>输入 VNC 代理的地址。</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyPassword" xml:space="preserve">
+    <value>输入 VNC 代理的密码。</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyPort" xml:space="preserve">
+    <value>输入 VNC 代理的端口。</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyType" xml:space="preserve">
+    <value>选择 VNC 代理的类型。</value>
+  </data>
+  <data name="PropertyDescriptionVNCProxyUsername" xml:space="preserve">
+    <value>输入 VNC 代理的用户名。</value>
+  </data>
+  <data name="Protocol" xml:space="preserve">
+    <value>协议</value>
+  </data>
+  <data name="ProtocolEventDisconnected" xml:space="preserve">
+    <value>已断开连接</value>
+  </data>
+  <data name="ProtocolEventDisconnectFailed" xml:space="preserve">
+    <value>断开连接失败！</value>
+  </data>
+  <data name="ProtocolToImport" xml:space="preserve">
+    <value>要导入的协议</value>
+  </data>
+  <data name="Proxy" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="ProxyAddress" xml:space="preserve">
+    <value>代理地址</value>
+  </data>
+  <data name="ProxyPassword" xml:space="preserve">
+    <value>代理密码</value>
+  </data>
+  <data name="ProxyPort" xml:space="preserve">
+    <value>代理端口</value>
+  </data>
+  <data name="ProxyTestFailed" xml:space="preserve">
+    <value>代理测试失败。</value>
+  </data>
+  <data name="ProxyTestSucceeded" xml:space="preserve">
+    <value>代理测试成功。</value>
+  </data>
+  <data name="ProxyType" xml:space="preserve">
+    <value>代理类型</value>
+  </data>
+  <data name="ProxyUsername" xml:space="preserve">
+    <value>代理用户名</value>
+  </data>
+  <data name="PsCanceled" xml:space="preserve">
+    <value>PowerShell 会话取消。</value>
+  </data>
+  <data name="PsConnectionFailed" xml:space="preserve">
+    <value>PowerShell 会话连接失败！</value>
+  </data>
+  <data name="PsFailed" xml:space="preserve">
+    <value>PowerShell 会话失败！</value>
+  </data>
+  <data name="PsLoginAttempts" xml:space="preserve">
+    <value>PowerShell 登录尝试：{0}</value>
+  </data>
+  <data name="PuttyDisposeFailed" xml:space="preserve">
+    <value>PuTTY 释放失败！</value>
+  </data>
+  <data name="PuttyFocusFailed" xml:space="preserve">
+    <value>PuTTY 获取焦点失败！</value>
+  </data>
+  <data name="PuttyHandle" xml:space="preserve">
+    <value>PuTTY 句柄：{0}</value>
+  </data>
+  <data name="PuttyKillFailed" xml:space="preserve">
+    <value>PuTTY 终止失败！</value>
+  </data>
+  <data name="PuttyResizeFailed" xml:space="preserve">
+    <value>PuTTY 调整大小失败！</value>
+  </data>
+  <data name="PuttySavedSessionsRootName" xml:space="preserve">
+    <value>已保存的会话</value>
+  </data>
+  <data name="PuttySession" xml:space="preserve">
+    <value>PuTTY 会话</value>
+  </data>
+  <data name="PuttySessionsConfig" xml:space="preserve">
+    <value>PuTTY 会话配置</value>
+  </data>
+  <data name="PuttySettings" xml:space="preserve">
+    <value>PuTTY 设置</value>
+  </data>
+  <data name="PuttyShowSettingsDialogFailed" xml:space="preserve">
+    <value>PuTTY 显示设置对话框失败！</value>
+  </data>
+  <data name="PuttyStuff" xml:space="preserve">
+    <value>PuTTY Stuff：{0}</value>
+  </data>
+  <data name="PuttyTimeout" xml:space="preserve">
+    <value>PuTTY 超时</value>
+  </data>
+  <data name="PuttyTitle" xml:space="preserve">
+    <value>PuTTY 标题：{0}</value>
+  </data>
+  <data name="Quick" xml:space="preserve">
+    <value>快速</value>
+  </data>
+  <data name="QuickConnect" xml:space="preserve">
+    <value>快速连接</value>
+  </data>
+  <data name="QuickConnectAddFailed" xml:space="preserve">
+    <value>添加快速连接失败！</value>
+  </data>
+  <data name="QuickConnectFailed" xml:space="preserve">
+    <value>快速连接失败！</value>
+  </data>
+  <data name="QuickConnectToolbar" xml:space="preserve">
+    <value>快速连接工具栏</value>
+  </data>
+  <data name="RadioCloseWarnExit" xml:space="preserve">
+    <value>仅退出程序时警告我(&amp;E)</value>
+  </data>
+  <data name="RadioCloseWarnMultiple" xml:space="preserve">
+    <value>关闭多个连接时警告我(&amp;M)</value>
+  </data>
+  <data name="RadioCloseWarnNever" xml:space="preserve">
+    <value>关闭连接时不要警告我(&amp;N)</value>
+  </data>
+  <data name="Raw" xml:space="preserve">
+    <value>RAW</value>
+  </data>
+  <data name="Rdp" xml:space="preserve">
+    <value>RDP</value>
+  </data>
+  <data name="Rdp16777216Colors" xml:space="preserve">
+    <value>16777216 色 (24 位)</value>
+  </data>
+  <data name="Rdp256Colors" xml:space="preserve">
+    <value>256 色 (8 位)</value>
+  </data>
+  <data name="Rdp32768Colors" xml:space="preserve">
+    <value>32768 色 (15 位)</value>
+  </data>
+  <data name="Rdp4294967296Colors" xml:space="preserve">
+    <value>4294967296 色 (32 位)</value>
+  </data>
+  <data name="Rdp65536Colors" xml:space="preserve">
+    <value>65536 色 (16 位)</value>
+  </data>
+  <data name="RdpConnectionTimeout" xml:space="preserve">
+    <value>RDP 连接超时</value>
+  </data>
+  <data name="RdpControlCreationFailed" xml:space="preserve">
+    <value>RDP 控件创建失败！</value>
+  </data>
+  <data name="RdpDisconnectFailed" xml:space="preserve">
+    <value>RDP 断开失败！</value>
+  </data>
+  <data name="RdpDrivesAll" xml:space="preserve">
+    <value>所有驱动器</value>
+  </data>
+  <data name="RdpDrivesCustom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="RdpDrivesLocal" xml:space="preserve">
+    <value>本地驱动器</value>
+  </data>
+  <data name="RdpDrivesNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="RdpErrorCode1" xml:space="preserve">
+    <value>会话已断开连接。可能是由于网络问题造成的。</value>
+  </data>
+  <data name="RdpErrorCode2" xml:space="preserve">
+    <value>RDP 控件已处于连接状态。</value>
+  </data>
+  <data name="RdpErrorCode3" xml:space="preserve">
+    <value>会话已断开连接。未设置有效的连接。</value>
+  </data>
+  <data name="RdpErrorCode4" xml:space="preserve">
+    <value>远程计算机无法访问。请确保两台计算机都已开启并连接到网络，并且远程桌面已启用。</value>
+  </data>
+  <data name="RdpErrorConnection" xml:space="preserve">
+    <value>RDP 连接错误！</value>
+  </data>
+  <data name="RdpErrorGetFailure" xml:space="preserve">
+    <value>RDP 信息检索失败！</value>
+  </data>
+  <data name="RdpErrorOutOfMemory" xml:space="preserve">
+    <value>RDP 内存不足！</value>
+  </data>
+  <data name="RdpErrorUnknown" xml:space="preserve">
+    <value>发生未知错误。</value>
+  </data>
+  <data name="RdpErrorWindowCreation" xml:space="preserve">
+    <value>RDP 窗口创建失败！</value>
+  </data>
+  <data name="RdpErrorWinsock" xml:space="preserve">
+    <value>RDP Winsock 错误！</value>
+  </data>
+  <data name="RdpFocusFailed" xml:space="preserve">
+    <value>RDP 获取焦点失败！</value>
+  </data>
+  <data name="RDPGateway" xml:space="preserve">
+    <value>RDP 网关</value>
+  </data>
+  <data name="RdpGatewayAccessToken" xml:space="preserve">
+    <value>RD 网关访问令牌</value>
+  </data>
+  <data name="RdpGatewayDomain" xml:space="preserve">
+    <value>RD 网关域</value>
+  </data>
+  <data name="RdpGatewayHostname" xml:space="preserve">
+    <value>RD 网关主机名</value>
+  </data>
+  <data name="RdpGatewayIsSupported" xml:space="preserve">
+    <value>所选协议支持 RD 网关。</value>
+  </data>
+  <data name="RdpGatewayNotSupported" xml:space="preserve">
+    <value>所选协议不支持 RD 网关。</value>
+  </data>
+  <data name="RdpGatewayPassword" xml:space="preserve">
+    <value>RD 网关密码</value>
+  </data>
+  <data name="RdpGatewayUsageMethod" xml:space="preserve">
+    <value>RD 网关使用方法</value>
+  </data>
+  <data name="RdpGatewayUseConnectionCredentials" xml:space="preserve">
+    <value>RD 网关使用连接凭据</value>
+  </data>
+  <data name="RdpGatewayUsername" xml:space="preserve">
+    <value>RD 网关用户名</value>
+  </data>
+  <data name="RdpOverallConnectionTimeout" xml:space="preserve">
+    <value>RDP 总体连接超时</value>
+  </data>
+  <data name="RdpProtocolVersionNotSupported" xml:space="preserve">
+    <value>当前系统不支持 RDP 协议版本 {0}。将改用默认版本。</value>
+  </data>
+  <data name="RdpReconnectCount" xml:space="preserve">
+    <value>RDP 重新连接计数</value>
+  </data>
+  <data name="RdpReconnectionCount" xml:space="preserve">
+    <value>RDP 重新连接尝试次数</value>
+  </data>
+  <data name="RdpSetAuthenticationLevelFailed" xml:space="preserve">
+    <value>RDP 设置身份验证级别失败！</value>
+  </data>
+  <data name="RdpSetConsoleSessionFailed" xml:space="preserve">
+    <value>RDP 设置控制台会话失败！</value>
+  </data>
+  <data name="RdpSetConsoleSwitch" xml:space="preserve">
+    <value>RDP 设置控制台开关失败！</value>
+  </data>
+  <data name="RdpSetCredentialsFailed" xml:space="preserve">
+    <value>RDP 设置凭据失败！</value>
+  </data>
+  <data name="RdpSetEventHandlersFailed" xml:space="preserve">
+    <value>RDP 设置事件处理程序失败！</value>
+  </data>
+  <data name="RdpSetGatewayFailed" xml:space="preserve">
+    <value>RDP 设置 RD 网关失败！</value>
+  </data>
+  <data name="RdpSetPerformanceFlagsFailed" xml:space="preserve">
+    <value>RDP 设置性能标志失败！</value>
+  </data>
+  <data name="RdpSetPortFailed" xml:space="preserve">
+    <value>RDP 设置端口失败！</value>
+  </data>
+  <data name="RdpSetPropsFailed" xml:space="preserve">
+    <value>RDP 设置属性失败！</value>
+  </data>
+  <data name="RdpSetRedirectionFailed" xml:space="preserve">
+    <value>RDP 设置重定向失败！</value>
+  </data>
+  <data name="RdpSetRedirectKeysFailed" xml:space="preserve">
+    <value>RDP 设置重定向键失败！</value>
+  </data>
+  <data name="RdpSetResolutionFailed" xml:space="preserve">
+    <value>RDP 设置分辨率失败！</value>
+  </data>
+  <data name="RdpSoundBringToThisComputer" xml:space="preserve">
+    <value>带到此计算机</value>
+  </data>
+  <data name="RdpSoundLeaveAtRemoteComputer" xml:space="preserve">
+    <value>留在远程计算机</value>
+  </data>
+  <data name="RDPStartProgram" xml:space="preserve">
+    <value>启动程序</value>
+  </data>
+  <data name="RDPStartProgramWorkDir" xml:space="preserve">
+    <value>启动程序工作目录</value>
+  </data>
+  <data name="RdpToggleFullscreenFailed" xml:space="preserve">
+    <value>RDP 切换全屏失败！</value>
+  </data>
+  <data name="RdpToggleSmartSizeFailed" xml:space="preserve">
+    <value>RDP 切换智能缩放失败！</value>
+  </data>
+  <data name="RdpVersion" xml:space="preserve">
+    <value>RDP 版本</value>
+  </data>
+  <data name="ReadOnly" xml:space="preserve">
+    <value>只读</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>重新连接</value>
+  </data>
+  <data name="ReconnectAllConnections" xml:space="preserve">
+    <value>重新连接所有连接</value>
+  </data>
+  <data name="ReconnectAtStartup" xml:space="preserve">
+    <value>启动时重新连接</value>
+  </data>
+  <data name="ReconnectToPreviouslyOpenedSessionsOnStartup" xml:space="preserve">
+    <value>启动时重新打开之前的会话</value>
+  </data>
+  <data name="Redirect" xml:space="preserve">
+    <value>重定向</value>
+  </data>
+  <data name="RedirectDiskDrivesCustom" xml:space="preserve">
+    <value>选择要重定向的驱动器：</value>
+  </data>
+  <data name="RedirectDrives" xml:space="preserve">
+    <value>驱动器</value>
+  </data>
+  <data name="RedirectKeys" xml:space="preserve">
+    <value>键盘组合键</value>
+  </data>
+  <data name="RedirectSmartCards" xml:space="preserve">
+    <value>智能卡</value>
+  </data>
+  <data name="RefreshScreen" xml:space="preserve">
+    <value>刷新屏幕</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>发布频道</value>
+  </data>
+  <data name="ReleaseChannelExplanation" xml:space="preserve">
+    <value>选择发布频道以控制 mRemoteNG 更新的推送方式。稳定版是默认频道，提供最稳定的体验。</value>
+  </data>
+  <data name="ReleasedUnderGPL" xml:space="preserve">
+    <value>根据 GPL 发布</value>
+  </data>
+  <data name="RemoteDesktopServices" xml:space="preserve">
+    <value>远程桌面服务</value>
+  </data>
+  <data name="RemoteFile" xml:space="preserve">
+    <value>远程文件</value>
+  </data>
+  <data name="RemoveAll" xml:space="preserve">
+    <value>全部移除</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="RenameTab" xml:space="preserve">
+    <value>重命名标签</value>
+  </data>
+  <data name="RenderingEngine" xml:space="preserve">
+    <value>渲染引擎</value>
+  </data>
+  <data name="ResetLayout" xml:space="preserve">
+    <value>重置布局</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>分辨率</value>
+  </data>
+  <data name="Rlogin" xml:space="preserve">
+    <value>Rlogin</value>
+  </data>
+  <data name="RunElevated" xml:space="preserve">
+    <value>以管理员权限运行</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SaveAll" xml:space="preserve">
+    <value>全部保存</value>
+  </data>
+  <data name="SaveConnectionFile" xml:space="preserve">
+    <value>保存连接文件</value>
+  </data>
+  <data name="SaveConnectionFileAs" xml:space="preserve">
+    <value>连接文件另存为</value>
+  </data>
+  <data name="SaveConnectionsAfterEveryEdit" xml:space="preserve">
+    <value>每次编辑后自动保存连接</value>
+  </data>
+  <data name="SaveConnectionsFileBeforeOpeningAnother" xml:space="preserve">
+    <value>加载另一个连接文件之前是否保存当前连接文件？</value>
+  </data>
+  <data name="SaveConnectionsOnExit" xml:space="preserve">
+    <value>退出时保存连接</value>
+  </data>
+  <data name="SaveConsOnExit" xml:space="preserve">
+    <value>退出时保存连接</value>
+  </data>
+  <data name="SaveImageFilter" xml:space="preserve">
+    <value>PNG 文件 (*.png)</value>
+  </data>
+  <data name="SaveOptionsBeforeClosing" xml:space="preserve">
+    <value>是否保存对选项所做的更改？</value>
+  </data>
+  <data name="Screen" xml:space="preserve">
+    <value>屏幕</value>
+  </data>
+  <data name="Screenshot" xml:space="preserve">
+    <value>截图</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>截图</value>
+  </data>
+  <data name="SearchPrompt" xml:space="preserve">
+    <value>搜索...</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="SelectPanel" xml:space="preserve">
+    <value>选择面板</value>
+  </data>
+  <data name="SendSpecialKeys" xml:space="preserve">
+    <value>发送特殊键</value>
+  </data>
+  <data name="SendTo" xml:space="preserve">
+    <value>发送到</value>
+  </data>
+  <data name="ServerNotAccessible" xml:space="preserve">
+    <value>服务器不可访问</value>
+  </data>
+  <data name="ServerStatus" xml:space="preserve">
+    <value>服务器状态</value>
+  </data>
+  <data name="SetHostnameLikeDisplayName" xml:space="preserve">
+    <value>将主机名设置为显示名称</value>
+  </data>
+  <data name="SetHostnameLikeDisplayNameNewConnection" xml:space="preserve">
+    <value>新连接将主机名设置为显示名称</value>
+  </data>
+  <data name="SettingsCouldNotBeSavedOrTrayDispose" xml:space="preserve">
+    <value>设置无法保存或系统托盘释放失败！</value>
+  </data>
+  <data name="SettingsStoreFirstRunTitle" xml:space="preserve">
+    <value>选择存储提供程序</value>
+  </data>
+  <data name="SettingsStoreUnlockTitle" xml:space="preserve">
+    <value>解锁存储</value>
+  </data>
+  <data name="ShowDescriptionTooltips" xml:space="preserve">
+    <value>显示描述工具提示</value>
+  </data>
+  <data name="ShowForUser" xml:space="preserve">
+    <value>为用户显示</value>
+  </data>
+  <data name="ShowFullConsFilePath" xml:space="preserve">
+    <value>在主窗口标题中显示完整的连接文件路径</value>
+  </data>
+  <data name="ShowHelpText" xml:space="preserve">
+    <value>显示帮助文本</value>
+  </data>
+  <data name="ShowHideMenu" xml:space="preserve">
+    <value>显示/隐藏菜单</value>
+  </data>
+  <data name="ShowLogonInfoOnTabs" xml:space="preserve">
+    <value>在标签上显示登录信息</value>
+  </data>
+  <data name="ShowOnToolbar" xml:space="preserve">
+    <value>显示在工具栏上</value>
+  </data>
+  <data name="ShowOnToolbarColumnHeader" xml:space="preserve">
+    <value>显示在工具栏上</value>
+  </data>
+  <data name="ShowProtocolOnTabs" xml:space="preserve">
+    <value>在标签上显示协议</value>
+  </data>
+  <data name="ShowText" xml:space="preserve">
+    <value>显示文本</value>
+  </data>
+  <data name="ShowTheseMessageTypes" xml:space="preserve">
+    <value>显示这些消息类型</value>
+  </data>
+  <data name="SingleClickOnConnectionOpensIt" xml:space="preserve">
+    <value>单击连接打开它</value>
+  </data>
+  <data name="SingleClickOnOpenConnectionSwitchesToIt" xml:space="preserve">
+    <value>单击打开的连接切换到它</value>
+  </data>
+  <data name="SlowClickRenameEnabled" xml:space="preserve">
+    <value>启用慢速点击重命名</value>
+  </data>
+  <data name="SmartCard" xml:space="preserve">
+    <value>智能卡</value>
+  </data>
+  <data name="SmartSize" xml:space="preserve">
+    <value>智能缩放</value>
+  </data>
+  <data name="SmartSizeMode" xml:space="preserve">
+    <value>智能缩放模式</value>
+  </data>
+  <data name="Socks5" xml:space="preserve">
+    <value>SOCKS 5</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>排序</value>
+  </data>
+  <data name="SortAsc" xml:space="preserve">
+    <value>升序排序</value>
+  </data>
+  <data name="SortDesc" xml:space="preserve">
+    <value>降序排序</value>
+  </data>
+  <data name="SoundQuality" xml:space="preserve">
+    <value>声音质量</value>
+  </data>
+  <data name="Sounds" xml:space="preserve">
+    <value>声音</value>
+  </data>
+  <data name="SQLInfo" xml:space="preserve">
+    <value>SQL Server 信息</value>
+  </data>
+  <data name="SQLServer" xml:space="preserve">
+    <value>SQL Server</value>
+  </data>
+  <data name="SshBackgroundTransferFailed" xml:space="preserve">
+    <value>SSH 后台传输失败！</value>
+  </data>
+  <data name="SshFileTransfer" xml:space="preserve">
+    <value>SSH 文件传输</value>
+  </data>
+  <data name="SshOptions" xml:space="preserve">
+    <value>SSH 选项</value>
+  </data>
+  <data name="SshTransferFailed" xml:space="preserve">
+    <value>SSH 传输失败！</value>
+  </data>
+  <data name="SshTunnel" xml:space="preserve">
+    <value>SSH 隧道</value>
+  </data>
+  <data name="SshTunnelConfigProblem" xml:space="preserve">
+    <value>SSH 隧道配置错误！</value>
+  </data>
+  <data name="SshTunnelFailed" xml:space="preserve">
+    <value>SSH 隧道失败！</value>
+  </data>
+  <data name="SshTunnelIsNotPutty" xml:space="preserve">
+    <value>所选外部工具不是 PuTTY！</value>
+  </data>
+  <data name="SshTunnelNotConnected" xml:space="preserve">
+    <value>SSH 隧道未连接！</value>
+  </data>
+  <data name="SshTunnelNotInitialized" xml:space="preserve">
+    <value>SSH 隧道未初始化！</value>
+  </data>
+  <data name="SshTunnelPortNotReadyInTime" xml:space="preserve">
+    <value>SSH 隧道端口未及时准备就绪！</value>
+  </data>
+  <data name="SshV1" xml:space="preserve">
+    <value>SSH 版本 1</value>
+  </data>
+  <data name="SshV2" xml:space="preserve">
+    <value>SSH 版本 2</value>
+  </data>
+  <data name="StackTrace" xml:space="preserve">
+    <value>堆栈跟踪</value>
+  </data>
+  <data name="StartChat" xml:space="preserve">
+    <value>开始聊天</value>
+  </data>
+  <data name="StartFullScreen" xml:space="preserve">
+    <value>启动时全屏</value>
+  </data>
+  <data name="StartMinimized" xml:space="preserve">
+    <value>最小化启动</value>
+  </data>
+  <data name="StartupExit" xml:space="preserve">
+    <value>启动/退出</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="strBackup" xml:space="preserve">
+    <value>备份</value>
+  </data>
+  <data name="strBrowse" xml:space="preserve">
+    <value>浏览</value>
+  </data>
+  <data name="strConnectionBackupFrequency" xml:space="preserve">
+    <value>备份频率</value>
+  </data>
+  <data name="strConnectionsBackupMaxCount" xml:space="preserve">
+    <value>最大备份数</value>
+  </data>
+  <data name="strConnectionsBackupPath" xml:space="preserve">
+    <value>备份路径</value>
+  </data>
+  <data name="SwitchToErrorsAndInfos" xml:space="preserve">
+    <value>切换到错误和信息</value>
+  </data>
+  <data name="TabColor" xml:space="preserve">
+    <value>标签颜色</value>
+  </data>
+  <data name="TabsAndPanels" xml:space="preserve">
+    <value>标签和面板</value>
+  </data>
+  <data name="TabSecurity" xml:space="preserve">
+    <value>安全</value>
+  </data>
+  <data name="Telnet" xml:space="preserve">
+    <value>Telnet</value>
+  </data>
+  <data name="Terminal" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="TestConnection" xml:space="preserve">
+    <value>测试连接</value>
+  </data>
+  <data name="TestingConnection" xml:space="preserve">
+    <value>正在测试连接...</value>
+  </data>
+  <data name="TestProxy" xml:space="preserve">
+    <value>测试代理</value>
+  </data>
+  <data name="TestSettings" xml:space="preserve">
+    <value>测试设置</value>
+  </data>
+  <data name="TheFollowing" xml:space="preserve">
+    <value>以下</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="TimeoutInSeconds" xml:space="preserve">
+    <value>超时（秒）</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="TitleError" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="TitleInformation" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="TitlePassword" xml:space="preserve">
+    <value>需要密码</value>
+  </data>
+  <data name="TitlePasswordWithName" xml:space="preserve">
+    <value>需要密码 - {0}</value>
+  </data>
+  <data name="TitleSelectPanel" xml:space="preserve">
+    <value>选择面板</value>
+  </data>
+  <data name="TitleWarning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="TrackActiveConnectionInConnectionTree" xml:space="preserve">
+    <value>在连接树中跟踪活动连接</value>
+  </data>
+  <data name="TrackActiveConnectionInTheConnectionTree" xml:space="preserve">
+    <value>在连接树中跟踪活动连接</value>
+  </data>
+  <data name="Transfer" xml:space="preserve">
+    <value>传输</value>
+  </data>
+  <data name="TransferFile" xml:space="preserve">
+    <value>传输文件</value>
+  </data>
+  <data name="TryToIntegrate" xml:space="preserve">
+    <value>尝试集成</value>
+  </data>
+  <data name="UltraVncRepeater" xml:space="preserve">
+    <value>UltraVNC 中继器</value>
+  </data>
+  <data name="UltraVNCSCListeningPort" xml:space="preserve">
+    <value>UltraVNC SC 侦听端口</value>
+  </data>
+  <data name="UltraVNCSingleClick" xml:space="preserve">
+    <value>UltraVNC SingleClick</value>
+  </data>
+  <data name="UncheckProperties" xml:space="preserve">
+    <value>取消勾选不想保存的属性！</value>
+  </data>
+  <data name="UnhandledExceptionOccured" xml:space="preserve">
+    <value>发生未处理的异常</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>有可用更新</value>
+  </data>
+  <data name="UpdateCheck" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="UpdateCheckCompleteFailed" xml:space="preserve">
+    <value>更新检查失败！</value>
+  </data>
+  <data name="UpdateDownloadComplete" xml:space="preserve">
+    <value>更新下载完成！</value>
+  </data>
+  <data name="UpdateDownloadCompleteFailed" xml:space="preserve">
+    <value>更新下载失败！</value>
+  </data>
+  <data name="UpdateDownloadFailed" xml:space="preserve">
+    <value>更新下载失败！</value>
+  </data>
+  <data name="UpdateFrequencyCustom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="UpdateGetChangeLogFailed" xml:space="preserve">
+    <value>无法下载变更日志。</value>
+  </data>
+  <data name="UpdatePortableDownloadComplete" xml:space="preserve">
+    <value>更新下载完成！{0}您正在运行便携版，需要手动安装更新：{0}{0}{1}</value>
+  </data>
+  <data name="Updates" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UseAccessToken" xml:space="preserve">
+    <value>使用访问令牌</value>
+  </data>
+  <data name="UseConsoleSession" xml:space="preserve">
+    <value>使用控制台会话</value>
+  </data>
+  <data name="UseCredSsp" xml:space="preserve">
+    <value>使用 CredSSP</value>
+  </data>
+  <data name="UseDefault" xml:space="preserve">
+    <value>使用默认</value>
+  </data>
+  <data name="UseDifferentUsernameAndPassword" xml:space="preserve">
+    <value>使用不同的用户名和密码</value>
+  </data>
+  <data name="UseEnhancedMode" xml:space="preserve">
+    <value>使用增强模式</value>
+  </data>
+  <data name="UseExternalCredentialProvider" xml:space="preserve">
+    <value>使用外部凭据提供程序</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="UseRCG" xml:space="preserve">
+    <value>使用 RCG</value>
+  </data>
+  <data name="UseRestrictedAdmin" xml:space="preserve">
+    <value>使用受限管理模式</value>
+  </data>
+  <data name="UserField" xml:space="preserve">
+    <value>用户字段</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="UserViaAPI" xml:space="preserve">
+    <value>通过 API 的用户</value>
+  </data>
+  <data name="UseSameUsernameAndPassword" xml:space="preserve">
+    <value>使用相同的用户名和密码</value>
+  </data>
+  <data name="UseSmartCard" xml:space="preserve">
+    <value>使用智能卡</value>
+  </data>
+  <data name="UseSQLServer" xml:space="preserve">
+    <value>使用 SQL Server</value>
+  </data>
+  <data name="UseVmId" xml:space="preserve">
+    <value>使用 VM ID</value>
+  </data>
+  <data name="VaultOpenbao" xml:space="preserve">
+    <value>OpenBao</value>
+  </data>
+  <data name="VaultOpenbaoMount" xml:space="preserve">
+    <value>挂载路径</value>
+  </data>
+  <data name="VaultOpenbaoMountDescription" xml:space="preserve">
+    <value>OpenBao 凭据引擎的挂载路径（例如 secret/）</value>
+  </data>
+  <data name="VaultOpenbaoRole" xml:space="preserve">
+    <value>角色</value>
+  </data>
+  <data name="VaultOpenbaoRoleDescription" xml:space="preserve">
+    <value>用于创建凭据的 OpenBao 角色</value>
+  </data>
+  <data name="VaultOpenbaoSecretEngine" xml:space="preserve">
+    <value>秘密引擎</value>
+  </data>
+  <data name="VaultOpenbaoSecretEngineKeyValue" xml:space="preserve">
+    <value>Key/Value</value>
+  </data>
+  <data name="VaultOpenbaoSecretEngineLDAPDynamic" xml:space="preserve">
+    <value>LDAP 动态</value>
+  </data>
+  <data name="VaultOpenbaoSecretEngineLDAPStatic" xml:space="preserve">
+    <value>LDAP 静态</value>
+  </data>
+  <data name="VaultOpenbaoSecretEngineSSHOTP" xml:space="preserve">
+    <value>SSH OTP</value>
+  </data>
+  <data name="VaultOpenbaoToken" xml:space="preserve">
+    <value>令牌</value>
+  </data>
+  <data name="VaultOpenbaoTokenPropertyDescription" xml:space="preserve">
+    <value>用于对 OpenBao 进行身份验证的令牌</value>
+  </data>
+  <data name="Verify" xml:space="preserve">
+    <value>验证</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="ViewOnly" xml:space="preserve">
+    <value>仅查看</value>
+  </data>
+  <data name="VmId" xml:space="preserve">
+    <value>VM ID</value>
+  </data>
+  <data name="Vnc" xml:space="preserve">
+    <value>VNC</value>
+  </data>
+  <data name="VncConnectionDisconnectFailed" xml:space="preserve">
+    <value>VNC 断开连接失败！</value>
+  </data>
+  <data name="VncRefreshFailed" xml:space="preserve">
+    <value>VNC 刷新失败！</value>
+  </data>
+  <data name="VncSendSpecialKeysFailed" xml:space="preserve">
+    <value>VNC 发送特殊键失败！</value>
+  </data>
+  <data name="VncSetEventHandlersFailed" xml:space="preserve">
+    <value>VNC 设置事件处理程序失败！</value>
+  </data>
+  <data name="VncSetPropsFailed" xml:space="preserve">
+    <value>VNC 设置属性失败！</value>
+  </data>
+  <data name="VncToggleSmartSizeFailed" xml:space="preserve">
+    <value>VNC 切换智能缩放失败！</value>
+  </data>
+  <data name="VncToggleViewOnlyFailed" xml:space="preserve">
+    <value>VNC 切换仅查看模式失败！</value>
+  </data>
+  <data name="WaitForExit" xml:space="preserve">
+    <value>等待退出</value>
+  </data>
+  <data name="WarnIfAuthFails" xml:space="preserve">
+    <value>身份验证失败时发出警告</value>
+  </data>
+  <data name="Warnings" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="WarnMeOnlyWhenClosingMultipleConnections" xml:space="preserve">
+    <value>仅关闭多个连接时警告我</value>
+  </data>
+  <data name="WarnMeOnlyWhenExitingProgram" xml:space="preserve">
+    <value>仅退出程序时警告我</value>
+  </data>
+  <data name="WarnMeWhenClosingConnections" xml:space="preserve">
+    <value>关闭连接时警告我</value>
+  </data>
+  <data name="WebView2InitializationFailed" xml:space="preserve">
+    <value>WebView2 初始化失败</value>
+  </data>
+  <data name="Weekly" xml:space="preserve">
+    <value>每周</value>
+  </data>
+  <data name="WhenClosingConnections" xml:space="preserve">
+    <value>关闭连接时</value>
+  </data>
+  <data name="Windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="WorkingDirColumnHeader" xml:space="preserve">
+    <value>工作目录</value>
+  </data>
+  <data name="WorkingDirectory" xml:space="preserve">
+    <value>工作目录</value>
+  </data>
+  <data name="Wsl" xml:space="preserve">
+    <value>WSL</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+</root>
